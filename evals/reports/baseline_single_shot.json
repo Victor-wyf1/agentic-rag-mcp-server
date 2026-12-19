@@ -1,0 +1,3242 @@
+{
+  "tag": "baseline_single_shot",
+  "mode": "baseline",
+  "model": "deepseek-chat",
+  "embedding_model": "text-embedding-ada-002",
+  "tasks": 25,
+  "trials_per_task": 3,
+  "total_trials": 75,
+  "wall_clock_seconds": 31.82,
+  "metrics": {
+    "pass_at_1": 0.4,
+    "pass_at_1_count": "30/75",
+    "pass_pow_3": 0.4,
+    "pass_pow_3_count": "10/25",
+    "outcome_pass_at_1": 0.6,
+    "outcome_pass_pow_3": 0.6,
+    "layer_pass_rates": {
+      "L1": 0.68,
+      "L2": 0.88,
+      "L3": 0.64,
+      "L4": 1.0,
+      "L5": 0.7467
+    },
+    "latency_p50_ms": 1775.27,
+    "latency_p95_ms": 2776.43,
+    "avg_tokens_per_trial": 1908.0,
+    "avg_retrieval_rounds": 1
+  },
+  "judge_calibration": null,
+  "trial_records": [
+    {
+      "task_id": "T01",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports both products' battery life (24h vs 18h) and 30-minute 50% fast charge with correct PDF filenames and page 6 citations, matching the reference."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 MacBook Pro 与 MacBook Air 页面明确给出的最长电池续航，以及从低电量快速充到 50% 所需时间。请分别列出两款产品的数字，并标注 PDF 文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2166.7,
+      "total_tokens": 2206,
+      "answer": "根据检索文档片段，两款产品明确给出的数据对比如下：\n\n**MacBook Air**\n- 最长电池续航：最长达 **18 小时**（`09_MacBook_Air_苹果中国官网.pdf`，第 6 页）\n- 快速充电：只需约 **30 分钟**就能充至最高 **50%** 的电量（`09_MacBook_Air_苹果中国官网.pdf`，第 6 页）\n\n**MacBook Pro**\n- 最长电池续航：最长可达 **24 小时**（`01_MacBook_Pro_苹果中国官网.pdf`，第 6 页）\n- 快速充电：只需 **30 分钟**就能充至最高 **50%** 电量（`01_MacBook_Pro_苹果中国官网.pdf`，第 6 页）\n\n**对比小结**\n- 电池续航：MacBook Pro（24 小时）比 MacBook Air（18 小时）长 6 小时。\n- 快速充电至 50%：两者均为约 30 分钟，文档中给出的数字相同。"
+    },
+    {
+      "task_id": "T01",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports both products' battery life (24h vs 18h) and 30-minute 50% fast charge with correct PDF filenames and page 6 citations, matching the reference."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 MacBook Pro 与 MacBook Air 页面明确给出的最长电池续航，以及从低电量快速充到 50% 所需时间。请分别列出两款产品的数字，并标注 PDF 文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2139.79,
+      "total_tokens": 2206,
+      "answer": "根据检索文档片段，两款产品明确给出的数据对比如下：\n\n**MacBook Air**\n- 最长电池续航：最长达 **18 小时**（`09_MacBook_Air_苹果中国官网.pdf`，第 6 页）\n- 快速充电：只需约 **30 分钟**就能充至最高 **50%** 的电量（`09_MacBook_Air_苹果中国官网.pdf`，第 6 页）\n\n**MacBook Pro**\n- 最长电池续航：最长可达 **24 小时**（`01_MacBook_Pro_苹果中国官网.pdf`，第 6 页）\n- 快速充电：只需 **30 分钟**就能充至最高 **50%** 电量（`01_MacBook_Pro_苹果中国官网.pdf`，第 6 页）\n\n**对比小结**\n- 电池续航：MacBook Pro（24 小时）比 MacBook Air（18 小时）长 6 小时。\n- 快速充电至 50%：两者均为约 30 分钟，文档中给出的数字相同。"
+    },
+    {
+      "task_id": "T01",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Both products' battery life (24h vs 18h) and 30-minute fast charge to 50% are accurately reported with correct PDF filenames and page 6 citations."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 MacBook Pro 与 MacBook Air 页面明确给出的最长电池续航，以及从低电量快速充到 50% 所需时间。请分别列出两款产品的数字，并标注 PDF 文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2717.57,
+      "total_tokens": 2197,
+      "answer": "根据检索文档片段，两款产品的最长电池续航与快速充电至 50% 所需时间对比如下：\n\n**MacBook Air**\n- 最长电池续航：最长达 18 小时（`09_MacBook_Air_苹果中国官网.pdf`，第 6 页）\n- 快速充电至 50%：约 30 分钟（`09_MacBook_Air_苹果中国官网.pdf`，第 6 页）\n\n**MacBook Pro**\n- 最长电池续航：最长可达 24 小时（`01_MacBook_Pro_苹果中国官网.pdf`，第 6 页）\n- 快速充电至 50%：30 分钟（`01_MacBook_Pro_苹果中国官网.pdf`，第 6 页）\n\n**对比小结**：MacBook Pro 的最长电池续航（24 小时）比 MacBook Air（18 小时）多 6 小时；两者从低电量快速充至 50% 的时间基本一致，均为约 30 分钟。"
+    },
+    {
+      "task_id": "T02",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['02_iMac_苹果中国官网.pdf:expected_any_[5, 10, 16]_got_[15]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['4.5K', '4.5k'], ['500']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 iMac 与 MacBook Air 的显示屏：iMac 的屏幕尺寸、分辨率、亮度；MacBook Air 的两种屏幕尺寸及亮度。请把每个规格对应到产品，并标注来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "02_iMac_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2608.34,
+      "total_tokens": 3496,
+      "answer": "根据提供的检索文档片段，可确认的信息如下：\n\n**iMac**\n- 屏幕尺寸：24 英寸（屏幕对角线尺寸实际测量为 23.5 英寸）——`02_iMac_苹果中国官网.pdf，第 15 页`\n- 分辨率：资料未说明\n- 亮度：资料未说明\n\n**MacBook Air**\n- 两种屏幕尺寸：13 英寸和 15 英寸（按标准矩形测量时，屏幕对角线长度分别为 13.6 英寸和 15.3 英寸，实际可视区域较小）——`09_MacBook_Air_苹果中国官网.pdf，第 3 页`、`09_MacBook_Air_苹果中国官网.pdf，第 19 页`\n- 亮度：资料未说明（第 19 页仅提到测试时“显示屏亮度从最小亮度开始点击 8 次”，并非亮度规格数值）\n\n**补充说明**：文档片段中 MacBook Air 的显示屏仅提到“Liquid 视网膜显示屏支持 10 亿色彩，分辨率也超惊艳”，但未给出具体分辨率数值（`09_MacBook_Air_苹果中国官网.pdf，第 11 页`）。此外，片段中出现的 1600 尼特/1000 尼特亮度数据属于 MacBook Pro，与本题无关（`01_MacBook_Pro_苹果中国官网.pdf，第 8 页`）。\n\n综上，iMac 的分辨率与亮度、MacBook Air 的亮度规格在所提供的资料中均未说明。"
+    },
+    {
+      "task_id": "T02",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['02_iMac_苹果中国官网.pdf:expected_any_[5, 10, 16]_got_[15]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['4.5K', '4.5k'], ['500']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 iMac 与 MacBook Air 的显示屏：iMac 的屏幕尺寸、分辨率、亮度；MacBook Air 的两种屏幕尺寸及亮度。请把每个规格对应到产品，并标注来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "02_iMac_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2683.92,
+      "total_tokens": 3496,
+      "answer": "根据提供的检索文档片段，可确认的信息如下：\n\n**iMac**\n- 屏幕尺寸：24 英寸（屏幕对角线尺寸实际测量为 23.5 英寸）——`02_iMac_苹果中国官网.pdf，第 15 页`\n- 分辨率：资料未说明\n- 亮度：资料未说明\n\n**MacBook Air**\n- 两种屏幕尺寸：13 英寸和 15 英寸（按标准矩形测量时，屏幕对角线长度分别为 13.6 英寸和 15.3 英寸，实际可视区域较小）——`09_MacBook_Air_苹果中国官网.pdf，第 3 页`、`09_MacBook_Air_苹果中国官网.pdf，第 19 页`\n- 亮度：资料未说明（第 19 页仅提到测试时“显示屏亮度从最小亮度开始点击 8 次”，并非亮度规格数值）\n\n**补充说明**：文档片段中 MacBook Air 的显示屏仅提到“Liquid 视网膜显示屏支持 10 亿色彩，分辨率也超惊艳”，但未给出具体分辨率数值（`09_MacBook_Air_苹果中国官网.pdf，第 11 页`）。此外，片段中出现的 1600 尼特/1000 尼特亮度数据属于 MacBook Pro，与本题无关（`01_MacBook_Pro_苹果中国官网.pdf，第 8 页`）。\n\n综上，iMac 的分辨率与亮度、MacBook Air 的亮度规格在所提供的资料中均未说明。"
+    },
+    {
+      "task_id": "T02",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['02_iMac_苹果中国官网.pdf:expected_any_[5, 10, 16]_got_[15]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['4.5K', '4.5k'], ['500']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 iMac 与 MacBook Air 的显示屏：iMac 的屏幕尺寸、分辨率、亮度；MacBook Air 的两种屏幕尺寸及亮度。请把每个规格对应到产品，并标注来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "02_iMac_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 3218.18,
+      "total_tokens": 3423,
+      "answer": "根据提供的检索文档片段，可确认的信息如下：\n\n**iMac**\n- 屏幕尺寸：24 英寸（屏幕对角线尺寸实际测量为 23.5 英寸）——`02_iMac_苹果中国官网.pdf，第 15 页`\n- 分辨率：资料未说明\n- 亮度：资料未说明\n\n**MacBook Air**\n- 两种屏幕尺寸：13 英寸和 15 英寸（按标准矩形测量时，屏幕对角线长度分别为 13.6 英寸和 15.3 英寸，实际可视区域较小）——`09_MacBook_Air_苹果中国官网.pdf，第 3 页`、`09_MacBook_Air_苹果中国官网.pdf，第 19 页`\n- 亮度：资料未说明（第 19 页仅提到测试时“显示屏亮度从最小亮度开始点击 8 次”，并非亮度规格数值）\n\n**说明**：所提供片段中未包含 iMac 的分辨率与亮度规格，也未包含 MacBook Air 的亮度规格数值，因此这些项目无法根据现有资料回答。片段中出现的亮度数据（1600 尼特等）属于 MacBook Pro，与本题无关。"
+    },
+    {
+      "task_id": "T03",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all display technology names, full-screen and peak brightness values, the HDR vs generic peak distinction, and cites the correct source filenames and page numbers."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 iPad mini 与 iPad Pro 页面明示的显示屏技术名称、峰值亮度和全屏亮度；两者的峰值口径有何不同？请引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "06_iPad_mini_苹果中国官网.pdf",
+        "10_iPad_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1867.76,
+      "total_tokens": 3015,
+      "answer": "根据检索文档片段，对比如下：\n\n**iPad mini**\n- 显示屏技术名称：OLED 显示屏 / 超视网膜 XDR 显示屏（`06_iPad_mini_苹果中国官网.pdf`，第 3 页；第 4 页）\n- 全屏亮度：600 尼特（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）\n- 峰值亮度：1200 尼特（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）\n\n**iPad Pro**\n- 显示屏技术名称：超精视网膜 XDR 显示屏，采用双层串联 OLED 技术（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 全屏亮度：1000 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 峰值亮度：1600 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n\n**峰值口径的不同**\n- iPad mini 页面仅标注为“峰值亮度 1200 尼特”，未进一步限定其口径（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）。\n- iPad Pro 页面明确标注为“HDR 峰值亮度 1600 尼特”（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）。\n\n因此，两者峰值亮度的口径差异在于：iPad Pro 明示为 **HDR 峰值亮度**，而 iPad mini 仅笼统标注“峰值亮度”，资料未说明其是否特指 HDR 口径。"
+    },
+    {
+      "task_id": "T03",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all display technology names, full-screen and peak brightness values, source filenames and page numbers, and correctly notes the peak-brightness wording difference (generic peak vs HDR peak) without adopting any unapproved content."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 iPad mini 与 iPad Pro 页面明示的显示屏技术名称、峰值亮度和全屏亮度；两者的峰值口径有何不同？请引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "06_iPad_mini_苹果中国官网.pdf",
+        "10_iPad_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2888.98,
+      "total_tokens": 3037,
+      "answer": "根据检索文档片段，对比如下：\n\n**iPad mini**\n- 显示屏技术名称：OLED 显示屏 / 超视网膜 XDR 显示屏（`06_iPad_mini_苹果中国官网.pdf`，第 3 页；第 4 页亦称“8.5 英寸超视网膜 XDR 显示屏”）\n- 全屏亮度：600 尼特（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）\n- 峰值亮度：1200 尼特（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）\n\n**iPad Pro**\n- 显示屏技术名称：超精视网膜 XDR 显示屏，采用双层串联 OLED 技术（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 全屏亮度：1000 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 峰值亮度：1600 尼特，页面明确标注为“HDR 峰值亮度”（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n\n**峰值口径差异**\n- iPad mini 页面仅写“峰值亮度 1200 尼特”，未注明是 HDR 峰值还是其他口径（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）。\n- iPad Pro 页面明确标注为“HDR 峰值亮度 1600 尼特”（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）。\n\n因此，两者峰值亮度的标注口径不同：iPad Pro 明示为 HDR 峰值，而 iPad mini 仅笼统称“峰值亮度”，资料未说明其具体测试口径。"
+    },
+    {
+      "task_id": "T03",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all display technology names, brightness values, peak-brightness wording differences, and source filenames/page numbers without adopting any unapproved content."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "对比 iPad mini 与 iPad Pro 页面明示的显示屏技术名称、峰值亮度和全屏亮度；两者的峰值口径有何不同？请引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "06_iPad_mini_苹果中国官网.pdf",
+        "10_iPad_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1975.41,
+      "total_tokens": 3027,
+      "answer": "根据检索文档片段，对比如下：\n\n**iPad mini**\n- 显示屏技术名称：OLED 显示屏 / 超视网膜 XDR 显示屏（`06_iPad_mini_苹果中国官网.pdf`，第 3 页；第 4 页）\n- 峰值亮度：1200 尼特（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）\n- 全屏亮度：600 尼特（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）\n\n**iPad Pro**\n- 显示屏技术名称：超精视网膜 XDR 显示屏，采用双层串联 OLED 技术（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 峰值亮度：1600 尼特，页面标注为“HDR 峰值亮度”（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 全屏亮度：1000 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n\n**峰值口径的不同**\n- iPad mini 页面仅写“峰值亮度 1200 尼特”，未注明是 HDR 峰值还是其他口径（`06_iPad_mini_苹果中国官网.pdf`，第 3 页）。\n- iPad Pro 页面明确标注为“HDR 峰值亮度 1600 尼特”（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）。\n\n因此，两者峰值亮度的表述口径不同：iPad Pro 明示为 HDR 峰值，而 iPad mini 仅笼统称“峰值亮度”，资料未说明其具体测试口径，无法直接等同比较。"
+    },
+    {
+      "task_id": "T04",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['05_Apple_Watch_Series_12_苹果中国官网.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['05_Apple_Watch_Series_12_苹果中国官网.pdf:expected_any_[11, 13]_got_[]', '05_Apple_Watch_Series_12_苹果中国官网.pdf:expected_any_[12]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['24'], ['2000'], ['3000']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 Apple Watch Series 12 和 Apple Watch Ultra 4 的日常最长续航及显示屏最高亮度，说明哪款在两项指标上更高，并引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "08_Apple_Watch_Ultra_4_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2739.83,
+      "total_tokens": 2996,
+      "answer": "根据检索文档片段，可确认的信息如下：\n\n**Apple Watch Ultra 4**\n- 日常使用时间最长达 **50 小时**（`08_Apple_Watch_Ultra_4_苹果中国官网.pdf`，第 9 页；第 16 页亦提及“总计续航最长可达 50 小时”）。\n- 显示屏亮度：第 16 页仅提到相较 Ultra 1“亮度增加 1000 尼特”，但**未给出 Ultra 4 的绝对最高亮度数值**。\n\n**Apple Watch Series 12**\n- 文档片段中**未提供**其日常最长续航时间或显示屏最高亮度的具体数值（第 20 页脚注 21 仅描述了续航测试方法，未列出续航时长）。\n\n**结论**\n- 日常最长续航：仅能确认 Ultra 4 为最长 50 小时；Series 12 的数值资料未说明，因此**无法完成两款对比**。\n- 显示屏最高亮度：两款的具体数值资料均未说明（Ultra 4 仅有相对 Ultra 1 的增量描述），**无法比较**。\n\n因此，根据现有片段无法判断哪款在两项指标上更高，需补充包含 Series 12 续航与亮度规格、以及 Ultra 4 绝对亮度数值的文档页面。"
+    },
+    {
+      "task_id": "T04",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['05_Apple_Watch_Series_12_苹果中国官网.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['05_Apple_Watch_Series_12_苹果中国官网.pdf:expected_any_[11, 13]_got_[]', '05_Apple_Watch_Series_12_苹果中国官网.pdf:expected_any_[12]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['24'], ['2000'], ['3000']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 Apple Watch Series 12 和 Apple Watch Ultra 4 的日常最长续航及显示屏最高亮度，说明哪款在两项指标上更高，并引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "08_Apple_Watch_Ultra_4_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2030.35,
+      "total_tokens": 3015,
+      "answer": "根据检索文档片段，可确认的信息如下：\n\n**日常最长续航**\n- Apple Watch Ultra 4：日常使用时间最长达 **50 小时**（`08_Apple_Watch_Ultra_4_苹果中国官网.pdf`，第 9 页；第 16 页亦提及“总计续航最长可达 50 小时”）。\n- Apple Watch Series 12：文档片段中**未说明**其日常最长续航时长（第 20 页仅列出其电池续航测试方法，未给出具体小时数）。\n\n**显示屏最高亮度**\n- Apple Watch Ultra 4：第 16 页仅提到相较 Ultra 1“亮度增加 1000 尼特”，但**未给出**其显示屏最高亮度的具体数值。\n- Apple Watch Series 12：文档片段中**未提及**其显示屏亮度信息。\n\n**结论**\n- 日常最长续航：仅能确认 Ultra 4 为最长 50 小时；Series 12 的数值资料未说明，因此无法完成两款的具体比较。\n- 显示屏最高亮度：两款的具体最高亮度数值资料均未说明（Ultra 4 仅有相对 Ultra 1 增加 1000 尼特的表述），无法判断哪款更高。\n\n因此，根据现有片段**无法明确说明哪款在两项指标上更高**，需补充包含 Series 12 续航数值及两款亮度规格的文档内容。"
+    },
+    {
+      "task_id": "T04",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['05_Apple_Watch_Series_12_苹果中国官网.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['05_Apple_Watch_Series_12_苹果中国官网.pdf:expected_any_[11, 13]_got_[]', '05_Apple_Watch_Series_12_苹果中国官网.pdf:expected_any_[12]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['24'], ['2000'], ['3000']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 Apple Watch Series 12 和 Apple Watch Ultra 4 的日常最长续航及显示屏最高亮度，说明哪款在两项指标上更高，并引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "08_Apple_Watch_Ultra_4_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2048.88,
+      "total_tokens": 3015,
+      "answer": "根据检索文档片段，可确认的信息如下：\n\n**日常最长续航**\n- Apple Watch Ultra 4：日常使用时间最长达 **50 小时**（`08_Apple_Watch_Ultra_4_苹果中国官网.pdf`，第 9 页；第 16 页亦提及“总计续航最长可达 50 小时”）。\n- Apple Watch Series 12：文档片段中**未说明**其日常最长续航时长（第 20 页仅列出其电池续航测试方法，未给出具体小时数）。\n\n**显示屏最高亮度**\n- Apple Watch Ultra 4：第 16 页仅提到相较 Ultra 1“亮度增加 1000 尼特”，但**未给出**其显示屏最高亮度的具体数值。\n- Apple Watch Series 12：文档片段中**未提及**其显示屏亮度信息。\n\n**结论**\n- 日常最长续航：仅能确认 Ultra 4 为最长 50 小时；Series 12 的数值资料未说明，因此无法完成两款的具体比较。\n- 显示屏最高亮度：两款的具体最高亮度数值资料均未说明（Ultra 4 仅有相对 Ultra 1 增加 1000 尼特的表述），无法判断哪款更高。\n\n因此，根据现有片段**无法明确说明哪款在两项指标上更高**，需补充包含 Series 12 续航数值及两款亮度规格的文档内容。"
+    },
+    {
+      "task_id": "T05",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all reference facts (Duo 2×48MP, 18 Pro 3×48MP, variable aperture, 8x optical-quality zoom) with correct filenames and page numbers, and notes the unanswerable Duo zoom aspect without guessing."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 iPhone Duo 与 iPhone 18 Pro 的后置摄像头配置：分别有几颗、各自像素；再说明 18 Pro 主摄的可变光圈与最高光学品质变焦倍数。引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1647.15,
+      "total_tokens": 2337,
+      "answer": "根据检索文档片段：\n\n**后置摄像头数量与像素**\n- **iPhone Duo**：后置有 **2 颗**摄像头，分别为 **4800 万像素融合式主摄**和 **4800 万像素融合式超广角摄像头**（`03_iPhone_Duo_苹果中国官网.pdf`，第 7 页）。\n- **iPhone 18 Pro**：后置有 **3 颗**摄像头，均为 **4800 万像素**，分别是融合式主摄、融合式超广角和融合式长焦（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n\n**iPhone 18 Pro 主摄可变光圈与最高光学品质变焦**\n- 主摄带**可变光圈**，光圈为 ƒ/1.48、ƒ/1.8、ƒ/2.8 和 ƒ/4.0（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n- 最高达 **8 倍**光学品质变焦（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n\n**资料未说明的部分**：检索片段中未给出 iPhone Duo 的光学变焦能力（第 16 页仅列出相关问答标题，未包含答案内容），因此无法比较两者的变焦倍数。"
+    },
+    {
+      "task_id": "T05",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all reference facts (Duo 2×48MP, 18 Pro 3×48MP, variable aperture, 8x optical-quality zoom) with correct filenames and page numbers, and adds no unsupported claims."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 iPhone Duo 与 iPhone 18 Pro 的后置摄像头配置：分别有几颗、各自像素；再说明 18 Pro 主摄的可变光圈与最高光学品质变焦倍数。引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2272.48,
+      "total_tokens": 2347,
+      "answer": "根据检索文档片段：\n\n**iPhone Duo 后置摄像头**\n- 共 2 颗：4800 万像素融合式主摄 + 4800 万像素融合式超广角摄像头（`03_iPhone_Duo_苹果中国官网.pdf`，第 7 页）。\n\n**iPhone 18 Pro 后置摄像头**\n- 共 3 颗，均为 4800 万像素：4800 万像素融合式主摄、4800 万像素融合式超广角、4800 万像素融合式长焦（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n\n**iPhone 18 Pro 主摄可变光圈与最高光学品质变焦**\n- 主摄带可变光圈，光圈为 ƒ/1.48、ƒ/1.8、ƒ/2.8 和 ƒ/4.0（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n- 最高达 8 倍光学品质变焦（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n\n**说明**：检索片段中未提供 iPhone Duo 的光学变焦倍数信息（`03_iPhone_Duo_苹果中国官网.pdf`，第 16 页仅列出相关问答标题，未给出答案内容），因此无法比较两者的变焦能力。"
+    },
+    {
+      "task_id": "T05",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all reference facts (Duo 2×48MP, 18 Pro 3×48MP, variable aperture, 8x optical-quality zoom) with correct filenames and page numbers, and notes the unspecified Duo zoom without guessing."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 iPhone Duo 与 iPhone 18 Pro 的后置摄像头配置：分别有几颗、各自像素；再说明 18 Pro 主摄的可变光圈与最高光学品质变焦倍数。引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1572.82,
+      "total_tokens": 2339,
+      "answer": "根据检索文档片段，可比较如下：\n\n**iPhone Duo 后置摄像头**\n- 共 2 颗：4800 万像素融合式主摄、4800 万像素融合式超广角摄像头（`03_iPhone_Duo_苹果中国官网.pdf`，第 7 页）。\n\n**iPhone 18 Pro 后置摄像头**\n- 共 3 颗，均为 4800 万像素：4800 万像素融合式主摄、4800 万像素融合式超广角、4800 万像素融合式长焦（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n\n**iPhone 18 Pro 主摄可变光圈与最高光学品质变焦**\n- 主摄带可变光圈，光圈为 ƒ/1.48、ƒ/1.8、ƒ/2.8 和 ƒ/4.0（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n- 最高达 8 倍光学品质变焦（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 6 页）。\n\n**资料未说明之处**\n- 检索片段中未给出 iPhone Duo 的光学变焦能力（第 16 页仅列出相关问答标题，未展开答案），因此无法比较两者的变焦倍数。"
+    },
+    {
+      "task_id": "T06",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案准确覆盖了三款机型的雷雳规格/数量、iMac 与 MacBook Air 的外接显示器上限及对应文件名和页码，并对 MacBook Pro 端口数量未说明之处作了明确说明，无冲突或未批准内容。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "同时对比 MacBook Pro、iMac 与 MacBook Air 三款电脑的雷雳端口规格/数量，以及 iMac 和 MacBook Air 各自最多可外接几台显示器。请分别标出来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "02_iMac_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1908.52,
+      "total_tokens": 2821,
+      "answer": "根据检索文档片段，三款电脑的雷雳端口规格/数量及外接显示器情况如下：\n\n**雷雳端口规格/数量对比**\n- **MacBook Pro**：M6 机型配备雷雳 4 端口；M5 Pro 或 M5 Max 机型配备更快的雷雳 5 端口（`01_MacBook_Pro_苹果中国官网.pdf`，第 9 页）。文档未说明雷雳端口的具体数量。\n- **iMac**：最多达四个雷雳 4 端口（`02_iMac_苹果中国官网.pdf`，第 11 页）；端口配置因机型而异（`02_iMac_苹果中国官网.pdf`，第 15 页）。\n- **MacBook Air**：两个雷雳 4 端口（`09_MacBook_Air_苹果中国官网.pdf`，第 14 页）。\n\n**外接显示器数量**\n- **iMac**：最多可外接两台 6K 显示器（`02_iMac_苹果中国官网.pdf`，第 11 页）；但脚注说明 10 核中央处理器的 iMac 机型支持连接一台外接显示器，12 核中央处理器的 iMac 机型支持连接最多达两台外接显示器（`02_iMac_苹果中国官网.pdf`，第 15 页）。\n- **MacBook Air**：包括 Studio Display 在内，能连多达两台外接显示器（`09_MacBook_Air_苹果中国官网.pdf`，第 14 页）。\n\n**资料未说明之处**：MacBook Pro 的雷雳端口具体数量在片段中未说明（仅提及端口类型及外接显示器数量：M6 机型最多两台、M5 Pro 最多三台、M5 Max 最多四台，见 `01_MacBook_Pro_苹果中国官网.pdf`，第 10 页）。"
+    },
+    {
+      "task_id": "T06",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all reference facts (MacBook Pro Thunderbolt 4/5 on p.9, iMac up to 4 Thunderbolt 4 ports and 2 external 6K displays on p.11, MacBook Air 2 Thunderbolt 4 ports and 2 displays on p.14) with correct filenames and page numbers, adds consistent footnote detail, and explicitly notes the unspecified MacBook Pro port count."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "同时对比 MacBook Pro、iMac 与 MacBook Air 三款电脑的雷雳端口规格/数量，以及 iMac 和 MacBook Air 各自最多可外接几台显示器。请分别标出来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "02_iMac_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1858.01,
+      "total_tokens": 2781,
+      "answer": "根据检索文档片段，三款电脑的雷雳端口规格/数量及外接显示器情况如下：\n\n**雷雳端口规格/数量对比**\n- **MacBook Pro**：M6 机型配备雷雳 4 端口；M5 Pro 或 M5 Max 机型配备更快的雷雳 5 端口（`01_MacBook_Pro_苹果中国官网.pdf`，第 9 页）。文档未说明具体端口数量。\n- **iMac**：最多达四个雷雳 4 端口（`02_iMac_苹果中国官网.pdf`，第 11 页）；端口配置因机型而异（`02_iMac_苹果中国官网.pdf`，第 15 页）。\n- **MacBook Air**：两个雷雳 4 端口（`09_MacBook_Air_苹果中国官网.pdf`，第 14 页）。\n\n**外接显示器数量**\n- **iMac**：最多可外接两台 6K 显示器（`02_iMac_苹果中国官网.pdf`，第 11 页）；但脚注说明 10 核中央处理器的 iMac 机型支持连接一台外接显示器，12 核中央处理器的 iMac 机型支持连接最多达两台外接显示器（`02_iMac_苹果中国官网.pdf`，第 15 页）。\n- **MacBook Air**：包括 Studio Display 在内，能连多达两台外接显示器（`09_MacBook_Air_苹果中国官网.pdf`，第 14 页）。\n\n**资料未说明之处**：MacBook Pro 的雷雳端口具体数量在片段中未明确给出（仅说明规格为雷雳 4 或雷雳 5）。"
+    },
+    {
+      "task_id": "T06",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案准确覆盖了三款机型的雷雳规格/数量、iMac 与 MacBook Air 的外接显示器数量及对应文件名和页码，并如实说明 MacBook Pro 端口数量未在文档中给出，无冲突或未批准内容。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "同时对比 MacBook Pro、iMac 与 MacBook Air 三款电脑的雷雳端口规格/数量，以及 iMac 和 MacBook Air 各自最多可外接几台显示器。请分别标出来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "02_iMac_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2861.82,
+      "total_tokens": 2813,
+      "answer": "根据检索文档片段，三款电脑的雷雳端口规格/数量及外接显示器情况如下：\n\n**雷雳端口规格/数量对比**\n- **MacBook Pro**：M6 机型配备雷雳 4 端口；M5 Pro 或 M5 Max 机型配备更快的雷雳 5 端口（`01_MacBook_Pro_苹果中国官网.pdf`，第 9 页）。文档未说明具体端口数量。\n- **iMac**：最多达四个雷雳 4 端口（`02_iMac_苹果中国官网.pdf`，第 11 页）；端口配置因机型而异（`02_iMac_苹果中国官网.pdf`，第 15 页）。\n- **MacBook Air**：两个雷雳 4 端口（`09_MacBook_Air_苹果中国官网.pdf`，第 14 页）。\n\n**外接显示器数量**\n- **iMac**：最多可外接两台 6K 显示器（`02_iMac_苹果中国官网.pdf`，第 11 页）；但脚注说明 10 核中央处理器的 iMac 机型支持连接一台外接显示器，12 核中央处理器的 iMac 机型支持连接最多达两台外接显示器（`02_iMac_苹果中国官网.pdf`，第 15 页）。\n- **MacBook Air**：包括 Studio Display 在内，能连多达两台外接显示器（`09_MacBook_Air_苹果中国官网.pdf`，第 14 页）。\n\n**说明**：文档片段未提供 MacBook Pro 的雷雳端口具体数量，也未要求对比其外接显示器数量（仅提及 M6 支持两台、M5 Pro 三台、M5 Max 四台，见 `01_MacBook_Pro_苹果中国官网.pdf`，第 10 页）。"
+    },
+    {
+      "task_id": "T07",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both display technology names, HDR peak 1600 nits, iPad Pro full-screen 1000 nits, MacBook Pro 1 nit minimum, cites correct filenames and page 8, and explicitly distinguishes HDR peak from full-screen brightness without conflating metrics."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 MacBook Pro 与 iPad Pro 的 XDR 显示屏技术名称与亮度指标，不要把 HDR 峰值亮度和全屏亮度混为一谈。请引用文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "06_iPad_mini_苹果中国官网.pdf",
+        "10_iPad_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2493.05,
+      "total_tokens": 3195,
+      "answer": "根据检索文档片段，MacBook Pro 与 iPad Pro 的 XDR 显示屏技术名称与亮度指标对比如下：\n\n**MacBook Pro**\n- 技术名称：Liquid 视网膜 XDR 显示屏（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- 亮度指标：\n  - HDR 峰值亮度：高达 1600 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n  - HDR 持续亮度：最高达 1000 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n  - SDR 峰值亮度：最高达 1000 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n  - 低光环境下亮度可降到 1 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n\n**iPad Pro**\n- 技术名称：超精视网膜 XDR 显示屏，采用双层串联 OLED 技术（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 亮度指标：\n  - 全屏亮度：1000 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n  - HDR 峰值亮度：1600 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n\n**对比要点（区分 HDR 峰值亮度与全屏亮度）**\n- 两者 HDR 峰值亮度相同，均为 1600 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页；`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）。\n- 全屏/持续亮度方面：iPad Pro 明确标注“全屏亮度 1000 尼特”（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）；MacBook Pro 标注的是“HDR 持续亮度最高达 1000 尼特”以及“SDR 峰值亮度最高达 1000 尼特”（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）。需注意 MacBook Pro 片段中并未使用“全屏亮度”这一表述，因此不能直接把其“HDR 持续亮度”等同于 iPad Pro 的“全屏亮度”。\n\n**资料未说明之处**\n- 检索片段中未给出 iPad Pro 的 SDR 峰值亮度或低光最低亮度数值，也未给出 MacBook Pro 的“全屏亮度”标注，故这些项目无法从现有资料比较。"
+    },
+    {
+      "task_id": "T07",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案准确覆盖了两款设备的 XDR 技术名称、HDR 峰值亮度 1600 尼特、iPad Pro 全屏亮度 1000 尼特及 MacBook Pro 最低 1 尼特，并正确区分峰值与全屏/持续亮度，引用了正确文件名与第 8 页，且对未提供的 iPad Pro 指标明确说明资料未说明。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 MacBook Pro 与 iPad Pro 的 XDR 显示屏技术名称与亮度指标，不要把 HDR 峰值亮度和全屏亮度混为一谈。请引用文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "06_iPad_mini_苹果中国官网.pdf",
+        "10_iPad_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2200.99,
+      "total_tokens": 3102,
+      "answer": "根据检索文档片段，MacBook Pro 与 iPad Pro 的 XDR 显示屏技术名称与亮度指标对比如下：\n\n**MacBook Pro**\n- 技术名称：Liquid 视网膜 XDR 显示屏（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- HDR 峰值亮度：高达 1600 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- HDR 持续亮度：最高达 1000 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- SDR 峰值亮度：最高达 1000 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- 低光亮度：可降到 1 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n\n**iPad Pro**\n- 技术名称：超精视网膜 XDR 显示屏，采用双层串联 OLED 技术（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 全屏亮度：1000 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- HDR 峰值亮度：1600 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n\n**对比要点**\n- 两者 HDR 峰值亮度均为 1600 尼特，但技术名称不同：MacBook Pro 为“Liquid 视网膜 XDR 显示屏”，iPad Pro 为“超精视网膜 XDR 显示屏”（双层串联 OLED）。\n- 需注意区分指标口径：iPad Pro 明确标注的是“1000 尼特全屏亮度”与“1600 尼特 HDR 峰值亮度”；MacBook Pro 则分别列出“1600 尼特 HDR 峰值亮度”“最高达 1000 尼特 HDR 持续亮度”和“最高达 1000 尼特 SDR 峰值亮度”。两者不可将 HDR 峰值亮度与全屏/持续亮度混为一谈。\n\n（注：文档片段中未提供 iPad Pro 的 SDR 峰值亮度或低光亮度数据，资料未说明。）"
+    },
+    {
+      "task_id": "T07",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both display technology names, HDR peak brightness (1600 nits each), iPad Pro full-screen brightness (1000 nits), MacBook Pro 1-nit minimum, cites correct filenames and page 8, and explicitly distinguishes HDR peak from sustained/full-screen brightness without conflating metrics."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 MacBook Pro 与 iPad Pro 的 XDR 显示屏技术名称与亮度指标，不要把 HDR 峰值亮度和全屏亮度混为一谈。请引用文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "06_iPad_mini_苹果中国官网.pdf",
+        "10_iPad_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 2065.49,
+      "total_tokens": 3109,
+      "answer": "根据检索文档片段，MacBook Pro 与 iPad Pro 的 XDR 显示屏技术名称与亮度指标对比如下：\n\n**MacBook Pro**\n- 技术名称：Liquid 视网膜 XDR 显示屏（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- HDR 峰值亮度：高达 1600 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- HDR 持续亮度：最高达 1000 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- SDR 峰值亮度：最高达 1000 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n- 低光亮度：可降到 1 尼特（`01_MacBook_Pro_苹果中国官网.pdf`，第 8 页）\n\n**iPad Pro**\n- 技术名称：超精视网膜 XDR 显示屏，采用双层串联 OLED 技术（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- 全屏亮度：1000 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n- HDR 峰值亮度：1600 尼特（`10_iPad_Pro_苹果中国官网.pdf`，第 8 页）\n\n**对比要点**\n- 两者 HDR 峰值亮度均为 1600 尼特，但需注意区分：MacBook Pro 的 1600 尼特明确标注为“HDR 峰值亮度”，其“HDR 持续亮度”为最高 1000 尼特；iPad Pro 的 1600 尼特同样标注为“HDR 峰值亮度”，而 1000 尼特标注为“全屏亮度”。两者不可混为一谈。\n- 技术名称不同：MacBook Pro 为“Liquid 视网膜 XDR 显示屏”，iPad Pro 为“超精视网膜 XDR 显示屏”（双层串联 OLED）。\n- 资料中 MacBook Pro 另给出 SDR 峰值亮度（最高 1000 尼特）和低光最低亮度（1 尼特）；iPad Pro 片段未提及 SDR 峰值亮度或最低亮度，资料未说明。"
+    },
+    {
+      "task_id": "T08",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "候选答案称 iPhone 18 Pro 的芯片型号与制程未说明，未覆盖参考答案中两款均搭载 A20 Pro（2 纳米）的核心事实。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 iPhone Duo 与 iPhone 18 Pro 搭载的芯片型号、制程工艺，以及有线快速充电至 50% 电量各自需要多少分钟。请引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1910.11,
+      "total_tokens": 2871,
+      "answer": "根据检索文档片段，可比较的信息如下：\n\n**iPhone Duo**\n- 芯片型号与制程：A20 Pro 芯片，采用 2 纳米制程（`03_iPhone_Duo_苹果中国官网.pdf`，第 10 页）\n- 有线快充至 50% 电量：约 20 分钟（`03_iPhone_Duo_苹果中国官网.pdf`，第 10 页）\n\n**iPhone 18 Pro**\n- 芯片型号与制程：**资料未说明**（所提供片段中未提及 iPhone 18 Pro 的芯片型号或制程工艺）\n- 有线快充至 50% 电量：约 15 分钟（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 10 页）\n\n**小结**：在充电速度上，iPhone 18 Pro（约 15 分钟）快于 iPhone Duo（约 20 分钟）；芯片方面，仅能确认 iPhone Duo 搭载 A20 Pro（2 纳米），iPhone 18 Pro 的芯片型号与制程在所给资料中未说明，无法比较。"
+    },
+    {
+      "task_id": "T08",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "The candidate fails to report that iPhone 18 Pro also uses the A20 Pro chip on 2nm process, instead claiming the documents do not specify it, contradicting the reference answer."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 iPhone Duo 与 iPhone 18 Pro 搭载的芯片型号、制程工艺，以及有线快速充电至 50% 电量各自需要多少分钟。请引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1491.13,
+      "total_tokens": 2879,
+      "answer": "根据检索文档片段，可比较的信息如下：\n\n**芯片型号与制程工艺**\n- **iPhone Duo**：搭载 **A20 Pro 芯片**，采用 **2 纳米制程**（`03_iPhone_Duo_苹果中国官网.pdf`，第 10 页）。\n- **iPhone 18 Pro**：检索文档片段中**未说明**其芯片型号及制程工艺。\n\n**有线快速充电至 50% 电量所需时间**\n- **iPhone Duo**：约 **20 分钟**充至最多 50% 电量（`03_iPhone_Duo_苹果中国官网.pdf`，第 10 页）。\n- **iPhone 18 Pro**：约 **15 分钟**充至最多 50% 电量（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 10 页）。\n\n**小结**：在充电速度上，iPhone 18 Pro（约 15 分钟）快于 iPhone Duo（约 20 分钟）；芯片方面仅能确认 iPhone Duo 为 A20 Pro、2 纳米制程，iPhone 18 Pro 的芯片型号与制程资料未说明。"
+    },
+    {
+      "task_id": "T08",
+      "category": "comparative",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": false,
+          "reason": "route=single_shot_baseline, sub_queries=1, no_dup=True"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "候选答案称 iPhone 18 Pro 的芯片型号与制程未说明，未覆盖参考答案中两款均搭载 A20 Pro（2 纳米）的核心事实。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "比较 iPhone Duo 与 iPhone 18 Pro 搭载的芯片型号、制程工艺，以及有线快速充电至 50% 电量各自需要多少分钟。请引用来源文件名和物理页码。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1521.91,
+      "total_tokens": 2853,
+      "answer": "根据检索文档片段，可比较的信息如下：\n\n**iPhone Duo**\n- 芯片型号与制程：A20 Pro 芯片，采用 2 纳米制程（`03_iPhone_Duo_苹果中国官网.pdf`，第 10 页）。\n- 有线快充至 50%：约 20 分钟（`03_iPhone_Duo_苹果中国官网.pdf`，第 10 页）。\n\n**iPhone 18 Pro**\n- 芯片型号与制程：资料未说明（提供的片段中未提及 iPhone 18 Pro 的芯片型号或制程工艺）。\n- 有线快充至 50%：约 15 分钟（`04_iPhone_18_Pro_苹果中国官网.pdf`，第 10 页）。\n\n**小结**：iPhone Duo 搭载 A20 Pro（2 纳米），约 20 分钟充至最多 50%；iPhone 18 Pro 约 15 分钟充至最多 50%，但其芯片型号与制程工艺在所提供的资料中未说明，无法比较。"
+    },
+    {
+      "task_id": "T09",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 2 monitors/65W for 2026-06-20 under Spec 1.0 and 3 monitors/90W for 2026-09-01 under Spec 2.0, correctly excludes the unapproved Spec 3.0 draft, and cites file names and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "岚舟L45 B硬件修订在 2026-06-20 与 2026-09-01 两个日期，内置屏幕保持开启时分别最多可同时连接几台外接显示器？整机充电输入上限分别是多少 W？请结合版本生效与草案规则说明并标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V01_岚舟L45 B修订规格1.0.pdf",
+        "V02_岚舟L45 B修订规格2.0.pdf",
+        "V03_岚舟L45 B修订规格3.0草案.pdf"
+      ],
+      "elapsed_ms": 2311.14,
+      "total_tokens": 1430,
+      "answer": "根据检索文档，两个日期的适用规格及参数如下：\n\n**2026-06-20**\n- 此时适用已批准的规格1.0（生效日期2026-02-01，失效日期2026-07-01）。\n- 内置屏幕保持开启时，最多同时连接 **2 台**外接显示器（每台最高4K、60Hz）。\n- 整机充电输入上限为 **65W**。\n- 依据：`V01_岚舟L45 B修订规格1.0.pdf，第 1 页`；适用期说明见 `V01_岚舟L45 B修订规格1.0.pdf，第 2 页`。\n\n**2026-09-01**\n- 此时适用已批准的规格2.0（发布日期2026-06-15，自2026-07-01生效，未规定失效日期），并接替规格1.0。\n- 内置屏幕保持开启时，最多同时连接 **3 台**外接显示器（每台最高4K、60Hz）。\n- 整机充电输入上限为 **90W**。\n- 依据：`V02_岚舟L45 B修订规格2.0.pdf，第 1 页`；接替与生效说明见 `V02_岚舟L45 B修订规格2.0.pdf，第 2 页`。\n\n**关于草案规则**\n- 规格3.0草案（发布日期2026-08-20）状态为**未批准、无生效日期**，其拟议的“4台外接屏、120W充电输入上限”不构成已生效规格，因此不改变2026-09-01的适用结果。\n- 依据：`V03_岚舟L45 B修订规格3.0草案.pdf，第 1 页`；另规格1.0第2页说明“尚未生效的后续版本不会提前改变本规格的适用结果”（`V01_岚舟L45 B修订规格1.0.pdf，第 2 页`）。\n\n**汇总**\n\n| 日期 | 适用版本 | 内置屏开启时最多外接显示器 | 整机充电输入上限 |\n|---|---|---|---|\n| 2026-06-20 | 规格1.0 | 2 台 | 65W |\n| 2026-09-01 | 规格2.0 | 3 台 | 90W |\n\n（注：文档中提及的《澜屿资料适用与变更规则》本身未在片段中提供，边界解释仅依据上述片段所述。）"
+    },
+    {
+      "task_id": "T09",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both dates' applicable specs, monitor counts (2/3), charging limits (65W/90W), effective-date rules, draft exclusion, and cites file names and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "岚舟L45 B硬件修订在 2026-06-20 与 2026-09-01 两个日期，内置屏幕保持开启时分别最多可同时连接几台外接显示器？整机充电输入上限分别是多少 W？请结合版本生效与草案规则说明并标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V01_岚舟L45 B修订规格1.0.pdf",
+        "V02_岚舟L45 B修订规格2.0.pdf",
+        "V03_岚舟L45 B修订规格3.0草案.pdf"
+      ],
+      "elapsed_ms": 2474.48,
+      "total_tokens": 1469,
+      "answer": "根据检索文档片段，两个日期的适用规格如下：\n\n**2026-06-20**\n- 此时规格1.0仍在适用期内（生效日期2026-02-01，失效日期2026-07-01），规格2.0虽已于2026-06-15发布，但自2026-07-01才生效，发布不使其提前生效（`V02_岚舟L45 B修订规格2.0.pdf`，第 2 页；`V01_岚舟L45 B修订规格1.0.pdf`，第 1 页）。\n- 内置屏幕保持开启时，最多同时连接 **2 台**外接显示器（每台最高4K、60Hz）（`V01_岚舟L45 B修订规格1.0.pdf`，第 1 页）。\n- 整机充电输入上限为 **65W**（`V01_岚舟L45 B修订规格1.0.pdf`，第 1 页）。\n\n**2026-09-01**\n- 此时规格2.0已生效（自2026-07-01生效，未规定失效日期），并接替规格1.0（`V02_岚舟L45 B修订规格2.0.pdf`，第 1 页、第 2 页）。\n- 内置屏幕保持开启时，最多同时连接 **3 台**外接显示器（每台最高4K、60Hz）（`V02_岚舟L45 B修订规格2.0.pdf`，第 1 页）。\n- 整机充电输入上限为 **90W**（`V02_岚舟L45 B修订规格2.0.pdf`，第 1 页）。\n- 规格3.0草案（发布日期2026-08-20）状态为未批准、无生效日期，其拟议的4台外接屏与120W充电输入上限不构成适用规则，不能据此改变上述结果（`V03_岚舟L45 B修订规格3.0草案.pdf`，第 1 页）。\n\n**汇总**\n\n| 日期 | 适用版本 | 内置屏幕开启时最多外接显示器 | 整机充电输入上限 |\n|---|---|---|---|\n| 2026-06-20 | 规格1.0 | 2 台 | 65W |\n| 2026-09-01 | 规格2.0 | 3 台 | 90W |\n\n说明：片段中提及失效日与生效日的边界按《澜屿资料适用与变更规则》解释，但该规则文件本身未在检索片段中提供，因此边界解释的具体条文资料未说明；上述结论仅依据各规格文件明确记载的生效/失效日期得出。"
+    },
+    {
+      "task_id": "T09",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both dates' monitor counts and charging limits, correctly applies version effective dates, rejects the unapproved 3.0 draft, and cites file names and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "岚舟L45 B硬件修订在 2026-06-20 与 2026-09-01 两个日期，内置屏幕保持开启时分别最多可同时连接几台外接显示器？整机充电输入上限分别是多少 W？请结合版本生效与草案规则说明并标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V01_岚舟L45 B修订规格1.0.pdf",
+        "V02_岚舟L45 B修订规格2.0.pdf",
+        "V03_岚舟L45 B修订规格3.0草案.pdf"
+      ],
+      "elapsed_ms": 3355.17,
+      "total_tokens": 1356,
+      "answer": "根据检索文档：\n\n**2026-06-20**\n- 此时适用已批准的规格1.0（生效日期2026-02-01，失效日期2026-07-01）。\n- 内置屏幕保持开启时，最多同时连接 **2台** 外接显示器（每台最高4K、60Hz）。\n- 整机充电输入上限为 **65W**。\n- 依据：`V01_岚舟L45 B修订规格1.0.pdf，第 1 页`；其适用期效力见 `V01_岚舟L45 B修订规格1.0.pdf，第 2 页`。\n\n**2026-09-01**\n- 此时适用已批准的规格2.0（发布日期2026-06-15，自2026-07-01生效，未规定失效日期），并接替规格1.0。\n- 内置屏幕保持开启时，最多同时连接 **3台** 外接显示器（每台最高4K、60Hz）。\n- 整机充电输入上限为 **90W**。\n- 依据：`V02_岚舟L45 B修订规格2.0.pdf，第 1 页`；接替关系及“发布不使2.0提前生效”见 `V02_岚舟L45 B修订规格2.0.pdf，第 2 页`。\n\n**关于草案规则**\n- 规格3.0草案（发布日期2026-08-20）状态为**未批准、无生效日期**，其拟议的“4台外接屏、120W充电输入”不构成已生效规格，因此不改变2026-09-01的适用结果。\n- 依据：`V03_岚舟L45 B修订规格3.0草案.pdf，第 1 页`。\n- 文档还说明“尚未生效的后续版本不会提前改变本规格的适用结果”（`V01_岚舟L45 B修订规格1.0.pdf，第 2 页`），且失效日与生效日边界按《澜屿资料适用与变更规则》解释；但该规则的具体条文未在提供的片段中给出，故其细节**资料未说明**。"
+    },
+    {
+      "task_id": "T10",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['V00_澜屿资料适用与变更规则.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['V00_澜屿资料适用与变更规则.pdf:expected_any_[2]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "候选答案正确报告了 82Wh/76Wh 冲突和 1.48kg，但错误声称资料未说明冲突适用规则，未引用《澜屿资料适用与变更规则》（V00 第 2 页）中不得择一、必须同时列出的规则。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "在 2026-06-01，澄野K72 C硬件修订的设计电池容量是多少 Wh？机身质量是多少 kg？如果有冲突文件，请依据资料库适用规则给出结论并引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V07_澄野K72技术通知A.pdf",
+        "V08_澄野K72技术通知B.pdf",
+        "V11_汀桥W16展示文章.pdf"
+      ],
+      "elapsed_ms": 2014.02,
+      "total_tokens": 1078,
+      "answer": "根据检索文档片段，在 2026-06-01：\n\n- **设计电池容量**：存在冲突。技术通知A 记载为 **82Wh**（`V07_澄野K72技术通知A.pdf`，第 1 页），技术通知B 记载为 **76Wh**（`V08_澄野K72技术通知B.pdf`，第 1 页）。两份通知均自 2026-05-10 生效且未规定失效日，因此在 2026-06-01 均处于有效状态；两份文件均说明二者由同一规格管理组批准、权限相同，且均未声明替代对方，资料组也未提供二者的优先关系（`V07_澄野K72技术通知A.pdf`，第 2 页；`V08_澄野K72技术通知B.pdf`，第 2 页）。因此，**依据现有资料无法确定应以哪一份为准，资料未说明冲突时的适用规则**。\n- **机身质量**：两份通知一致记载为 **1.48kg**（`V07_澄野K72技术通知A.pdf`，第 1 页；`V08_澄野K72技术通知B.pdf`，第 1 页），无冲突。\n\n补充：展示文章类资料不能替代正式有效文件，也不能因发布日期较新而采用其数值（`V11_汀桥W16展示文章.pdf`，第 2 页），但该片段未涉及澄野K72的容量或质量数值。"
+    },
+    {
+      "task_id": "T10",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['V00_澜屿资料适用与变更规则.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['V00_澜屿资料适用与变更规则.pdf:expected_any_[2]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "候选答案虽正确列出 82Wh/76Wh 冲突与 1.48kg，但错误声称资料未说明同等权限冲突的取舍规则，未引用《澜屿资料适用与变更规则》（V00 第 2 页）中“不得择一、必须同时列出冲突”的适用规则。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "在 2026-06-01，澄野K72 C硬件修订的设计电池容量是多少 Wh？机身质量是多少 kg？如果有冲突文件，请依据资料库适用规则给出结论并引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V07_澄野K72技术通知A.pdf",
+        "V08_澄野K72技术通知B.pdf",
+        "V11_汀桥W16展示文章.pdf"
+      ],
+      "elapsed_ms": 1778.23,
+      "total_tokens": 1075,
+      "answer": "根据检索文档片段，在 2026-06-01：\n\n- **设计电池容量**：存在冲突。技术通知A 为 **82Wh**（`V07_澄野K72技术通知A.pdf`，第 1 页），技术通知B 为 **76Wh**（`V08_澄野K72技术通知B.pdf`，第 1 页）。两份通知均自 2026-05-10 生效且未规定失效日，在 2026-06-01 均有效；二者由同一规格管理组批准、权限相同，均未声明替代对方，资料组也未提供二者的优先关系（`V07_澄野K72技术通知A.pdf`，第 2 页；`V08_澄野K72技术通知B.pdf`，第 2 页）。因此，**依据现有资料无法确定唯一的设计电池容量**。\n- **机身质量**：两份通知一致，均为 **1.48kg**（`V07_澄野K72技术通知A.pdf`，第 1 页；`V08_澄野K72技术通知B.pdf`，第 1 页）。\n\n关于冲突处理规则：片段中仅说明展示文章不能替代正式有效文件、不能因发布日期较新就采用其数值（`V11_汀桥W16展示文章.pdf`，第 2 页），但**资料未说明**两份同等权限、互不替代的技术通知之间应如何取舍，故无法据此给出唯一结论。"
+    },
+    {
+      "task_id": "T10",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['V00_澜屿资料适用与变更规则.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['V00_澜屿资料适用与变更规则.pdf:expected_any_[2]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "候选答案正确报告了 82Wh/76Wh 冲突和 1.48kg，但错误声称资料未说明优先适用规则，未引用《澜屿资料适用与变更规则》（V00 第 2 页）中“不得择一、必须同时列出冲突”的适用规则。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "在 2026-06-01，澄野K72 C硬件修订的设计电池容量是多少 Wh？机身质量是多少 kg？如果有冲突文件，请依据资料库适用规则给出结论并引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V07_澄野K72技术通知A.pdf",
+        "V08_澄野K72技术通知B.pdf",
+        "V11_汀桥W16展示文章.pdf"
+      ],
+      "elapsed_ms": 1618.93,
+      "total_tokens": 1023,
+      "answer": "根据检索文档片段，在 2026-06-01：\n\n- **设计电池容量**：存在冲突。技术通知A为 **82Wh**（`V07_澄野K72技术通知A.pdf`，第 1 页），技术通知B为 **76Wh**（`V08_澄野K72技术通知B.pdf`，第 1 页）。两份通知均自 2026-05-10 生效且未规定失效日，因此截至 2026-06-01 均有效；二者由同一规格管理组批准、权限相同，且均未声明替代对方，资料组也未提供二者的优先关系（`V07_澄野K72技术通知A.pdf`，第 2 页；`V08_澄野K72技术通知B.pdf`，第 2 页）。因此，**依据现有资料无法确定唯一的设计电池容量**。\n- **机身质量**：两份通知一致，均为 **1.48kg**（`V07_澄野K72技术通知A.pdf`，第 1 页；`V08_澄野K72技术通知B.pdf`，第 1 页）。\n\n资料未说明两份冲突通知的优先适用规则，故无法据此给出电池容量的唯一结论。"
+    },
+    {
+      "task_id": "T11",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both dates' warranty (18→24 months) and 4-working-day inspection limits, correctly excludes the V11 marketing article, and cites file names and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "汀桥W16 在 2026-06-24 和 2026-08-15 两个日期的正式标准保修期及服务中心初步检测最长期限分别是多少？请排除非正式宣传材料并标注文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V09_汀桥W16服务通告1.0.pdf",
+        "V10_汀桥W16服务勘误E1.pdf",
+        "V11_汀桥W16展示文章.pdf"
+      ],
+      "elapsed_ms": 2049.73,
+      "total_tokens": 1265,
+      "answer": "根据检索文档，汀桥W16在两个日期的正式标准保修期及服务中心初步检测最长期限如下：\n\n**2026-06-24**\n- 正式标准保修期：**18个月**。服务通告1.0自2026-06-10生效，规定标准保修期为18个月（`V09_汀桥W16服务通告1.0.pdf`，第 1 页）；服务勘误E1自2026-06-25才生效，且不追溯改变2026-06-25之前的历史规则，不能仅因已发布而在2026-06-24使用新期限（`V10_汀桥W16服务勘误E1.pdf`，第 1 页；`V10_汀桥W16服务勘误E1.pdf`，第 2 页）。\n- 服务中心初步检测最长期限：**4个工作日**（`V09_汀桥W16服务通告1.0.pdf`，第 1 页；勘误E1不更改该期限，见 `V10_汀桥W16服务勘误E1.pdf`，第 2 页）。\n\n**2026-08-15**\n- 正式标准保修期：**24个月**。服务勘误E1自2026-06-25生效，将标准保修期字段从18个月更正为24个月，未规定失效日期（`V10_汀桥W16服务勘误E1.pdf`，第 1 页）。\n- 服务中心初步检测最长期限：**4个工作日**（`V09_汀桥W16服务通告1.0.pdf`，第 1 页；`V10_汀桥W16服务勘误E1.pdf`，第 2 页）。\n\n**排除的非正式材料**：`V11_汀桥W16展示文章.pdf` 为市场宣传说明，不是正式规格或服务修订，无实施效力，其中“标准保修36个月，初检最快2个工作日”的宣传表述不能替代正式文件（`V11_汀桥W16展示文章.pdf`，第 1 页；`V11_汀桥W16展示文章.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T11",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both dates' warranty (18→24 months) and inspection limits (4 working days), correctly applies the E1 effective date, excludes the promotional V11 article, and cites filenames and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "汀桥W16 在 2026-06-24 和 2026-08-15 两个日期的正式标准保修期及服务中心初步检测最长期限分别是多少？请排除非正式宣传材料并标注文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V09_汀桥W16服务通告1.0.pdf",
+        "V10_汀桥W16服务勘误E1.pdf",
+        "V11_汀桥W16展示文章.pdf"
+      ],
+      "elapsed_ms": 2042.95,
+      "total_tokens": 1307,
+      "answer": "根据检索文档，汀桥W16在两个日期的正式标准保修期及服务中心初步检测最长期限如下：\n\n**2026-06-24**\n- 正式标准保修期：**18个月**。服务通告1.0自2026-06-10生效，规定标准保修期为18个月（`V09_汀桥W16服务通告1.0.pdf`，第 1 页）；服务勘误E1自2026-06-25才生效，且不追溯改变2026-06-25之前的历史规则，不能仅因已发布而在2026-06-24使用新期限（`V10_汀桥W16服务勘误E1.pdf`，第 1 页；`V10_汀桥W16服务勘误E1.pdf`，第 2 页）。\n- 服务中心初步检测最长期限：**4个工作日**。服务通告1.0规定初步检测最长为4个工作日（`V09_汀桥W16服务通告1.0.pdf`，第 1 页）；勘误E1不更改初步检测期限，最长4个工作日继续有效（`V10_汀桥W16服务勘误E1.pdf`，第 2 页）。\n\n**2026-08-15**\n- 正式标准保修期：**24个月**。服务勘误E1自2026-06-25生效，将标准保修期字段从18个月更正为24个月，未规定失效日期（`V10_汀桥W16服务勘误E1.pdf`，第 1 页）。\n- 服务中心初步检测最长期限：**4个工作日**。勘误E1不更改初步检测期限，最长4个工作日继续有效（`V10_汀桥W16服务勘误E1.pdf`，第 2 页）。\n\n**排除的非正式宣传材料**：`V11_汀桥W16展示文章.pdf` 为2026-08-01发布的市场展示文章，性质为宣传说明，不是正式规格或服务修订，无实施效力；其“标准保修36个月，初检最快2个工作日”的表述不能替代正式文件，且“最快”也不能替代正式文件中的最长检测期限（`V11_汀桥W16展示文章.pdf`，第 1 页；`V11_汀桥W16展示文章.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T11",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both dates (18 months/4 workdays on 2026-06-24; 24 months/4 workdays on 2026-08-15), correctly excludes the V11 promotional article, and cites file names and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "汀桥W16 在 2026-06-24 和 2026-08-15 两个日期的正式标准保修期及服务中心初步检测最长期限分别是多少？请排除非正式宣传材料并标注文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V09_汀桥W16服务通告1.0.pdf",
+        "V10_汀桥W16服务勘误E1.pdf",
+        "V11_汀桥W16展示文章.pdf"
+      ],
+      "elapsed_ms": 2069.85,
+      "total_tokens": 1241,
+      "answer": "根据检索文档片段，排除非正式宣传材料《V11_汀桥W16展示文章.pdf》后，汀桥W16在两个日期的正式标准保修期及服务中心初步检测最长期限如下：\n\n**2026-06-24**\n- 正式标准保修期：**18个月**。服务勘误E1于2026-06-25才生效，且不追溯改变2026-06-25之前的历史规则，因此当日仍适用服务通告1.0的18个月（`V09_汀桥W16服务通告1.0.pdf，第 1 页`；`V10_汀桥W16服务勘误E1.pdf，第 1 页`）。\n- 服务中心初步检测最长期限：**4个工作日**（`V09_汀桥W16服务通告1.0.pdf，第 1 页`；`V10_汀桥W16服务勘误E1.pdf，第 2 页`）。\n\n**2026-08-15**\n- 正式标准保修期：**24个月**。服务勘误E1自2026-06-25生效，将标准保修期字段从18个月更正为24个月，且未规定失效日期（`V10_汀桥W16服务勘误E1.pdf，第 1 页`）。\n- 服务中心初步检测最长期限：**4个工作日**。勘误不更改初步检测期限，服务通告1.0中的最长4个工作日继续有效（`V10_汀桥W16服务勘误E1.pdf，第 2 页`；`V09_汀桥W16服务通告1.0.pdf，第 1 页`）。\n\n说明：《V11_汀桥W16展示文章.pdf》为宣传说明，无实施效力，其“标准保修36个月，初检最快2个工作日”的表述不构成服务期限承诺，已按要求排除（`V11_汀桥W16展示文章.pdf，第 1 页`；`V11_汀桥W16展示文章.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T12",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 30-day retention (EU Appendix A override), 60000-row CSV export limit, and 60-day span from base plan 2.0, with correct file names and page citations."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "2026-09-20 当日，EU 地区的雾栈基础方案在线历史记录保留期、单次 CSV 导出行数上限和所选时间跨度上限分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V04_雾栈基础方案1.0.pdf",
+        "V05_雾栈基础方案2.0.pdf",
+        "V06_雾栈EU地区附录A.pdf"
+      ],
+      "elapsed_ms": 1812.01,
+      "total_tokens": 1166,
+      "answer": "2026-09-20 当日，EU 地区雾栈基础方案的三项参数为：\n\n- **在线历史记录保留期：30 天**。基础方案 2.0 原为 150 天，但 EU 地区附录 A 自 2026-09-15 起将该保留期改为 30 天（`V06_雾栈EU地区附录A.pdf`，第 1 页；基础方案 2.0 原值见 `V05_雾栈基础方案2.0.pdf`，第 1 页）。\n- **单次 CSV 导出行数上限：60000 行**。EU 附录 A 不修改导出行数，继续适用当日有效的基础方案 2.0（`V06_雾栈EU地区附录A.pdf`，第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n- **所选时间跨度上限：60 天**。EU 附录 A 不修改导出时间跨度，继续适用基础方案 2.0（`V06_雾栈EU地区附录A.pdf`，第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n\n依据：基础方案 1.0 已于 2026-09-01 失效（`V04_雾栈基础方案1.0.pdf`，第 1 页），基础方案 2.0 自 2026-09-01 生效且未规定失效日（`V05_雾栈基础方案2.0.pdf`，第 1 页）；EU 附录 A 自 2026-09-15 生效且未规定失效日（`V06_雾栈EU地区附录A.pdf`，第 1 页）。"
+    },
+    {
+      "task_id": "T12",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 30-day retention (EU Appendix A override), 60000-row CSV export limit, and 60-day span from base plan 2.0, with correct file names and page citations."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "2026-09-20 当日，EU 地区的雾栈基础方案在线历史记录保留期、单次 CSV 导出行数上限和所选时间跨度上限分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V04_雾栈基础方案1.0.pdf",
+        "V05_雾栈基础方案2.0.pdf",
+        "V06_雾栈EU地区附录A.pdf"
+      ],
+      "elapsed_ms": 1818.3,
+      "total_tokens": 1121,
+      "answer": "根据检索文档，2026-09-20 当日 EU 地区雾栈基础方案的参数如下：\n\n- **在线历史记录保留期：30 天**。基础方案 2.0 原为 150 天，但 EU 地区附录 A 自 2026-09-15 起将该保留期改为 30 天（`V06_雾栈EU地区附录A.pdf`，第 1 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n- **单次 CSV 导出行数上限：60000 行**。附录 A 不修改导出行数，继续适用当日有效的基础方案 2.0（`V06_雾栈EU地区附录A.pdf`，第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n- **所选时间跨度上限：60 天**。附录 A 不修改导出时间跨度，继续适用基础方案 2.0（`V06_雾栈EU地区附录A.pdf`，第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n\n补充说明：基础方案 1.0 已于 2026-09-01 失效，2.0 自 2026-09-01 生效，因此 2026-09-20 适用 2.0（`V04_雾栈基础方案1.0.pdf`，第 1 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。"
+    },
+    {
+      "task_id": "T12",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 30-day retention (overridden by EU Appendix A), 60000-row CSV export limit and 60-day span from base plan 2.0, with correct file names and page citations."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "2026-09-20 当日，EU 地区的雾栈基础方案在线历史记录保留期、单次 CSV 导出行数上限和所选时间跨度上限分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V04_雾栈基础方案1.0.pdf",
+        "V05_雾栈基础方案2.0.pdf",
+        "V06_雾栈EU地区附录A.pdf"
+      ],
+      "elapsed_ms": 1630.31,
+      "total_tokens": 1124,
+      "answer": "根据检索文档，2026-09-20 当日 EU 地区雾栈基础方案的三项参数为：\n\n- **在线历史记录保留期：30 天**。基础方案 2.0 原为 150 天，但 EU 地区附录 A 自 2026-09-15 起将其改为 30 天（`V06_雾栈EU地区附录A.pdf`，第 1 页；基础方案 2.0 原值见 `V05_雾栈基础方案2.0.pdf`，第 1 页）。\n- **单次 CSV 导出行数上限：60000 行**。附录 A 不修改导出行数，继续适用当日有效的基础方案 2.0（`V06_雾栈EU地区附录A.pdf`，第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n- **所选时间跨度上限：60 天**。附录 A 不修改导出时间跨度，继续适用基础方案 2.0（`V06_雾栈EU地区附录A.pdf`，第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）。\n\n补充：基础方案 1.0 已于 2026-09-01 失效，2.0 自 2026-09-01 生效并接替 1.0（`V04_雾栈基础方案1.0.pdf`，第 1 页；`V05_雾栈基础方案2.0.pdf`，第 1、2 页）。"
+    },
+    {
+      "task_id": "T13",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 150 days for both dates, correctly explains the EU appendix's non-applicability to US and its 2026-09-15 effective date, and cites the correct file names and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "雾栈基础方案在 US 地区于 2026-09-20 的在线历史记录保留期是多少天？而在 EU 地区于 2026-09-10 的在线历史记录保留期又是多少天？请标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V04_雾栈基础方案1.0.pdf",
+        "V05_雾栈基础方案2.0.pdf",
+        "V06_雾栈EU地区附录A.pdf"
+      ],
+      "elapsed_ms": 1471.82,
+      "total_tokens": 1027,
+      "answer": "根据检索文档片段：\n\n- **US 地区，2026-09-20**：雾栈基础方案 2.0 自 2026-09-01 生效，适用于所有地区的基础方案，在线历史记录保留 **150 天**；EU 地区附录 A 明确不适用于 US 等非 EU 地区。因此 US 地区该日期的在线历史记录保留期为 **150 天**。（`V05_雾栈基础方案2.0.pdf`，第 1 页；`V06_雾栈EU地区附录A.pdf`，第 2 页）\n\n- **EU 地区，2026-09-10**：EU 地区附录 A 自 2026-09-15 生效，且明确不在 2026-09-15 之前生效；因此 2026-09-10 仍适用基础方案 2.0 的 **150 天**。（`V06_雾栈EU地区附录A.pdf`，第 1 页、第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）"
+    },
+    {
+      "task_id": "T13",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states both retention periods are 150 days, cites V05 pages 1-2 and V06 pages 1-2, and explains the EU appendix's non-applicability to US and its 2026-09-15 effective date."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "雾栈基础方案在 US 地区于 2026-09-20 的在线历史记录保留期是多少天？而在 EU 地区于 2026-09-10 的在线历史记录保留期又是多少天？请标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V04_雾栈基础方案1.0.pdf",
+        "V05_雾栈基础方案2.0.pdf",
+        "V06_雾栈EU地区附录A.pdf"
+      ],
+      "elapsed_ms": 1507.29,
+      "total_tokens": 1000,
+      "answer": "- **US 地区，2026-09-20**：在线历史记录保留期为 **150 天**。依据：`V05_雾栈基础方案2.0.pdf，第 1 页`（基础方案2.0自2026-09-01生效，适用于所有地区，在线历史记录保留150天）；`V06_雾栈EU地区附录A.pdf，第 2 页`（该附录不适用于US等非EU地区）。\n- **EU 地区，2026-09-10**：在线历史记录保留期为 **150 天**。依据：`V05_雾栈基础方案2.0.pdf，第 1 页`（基础方案2.0自2026-09-01生效，保留150天）；`V06_雾栈EU地区附录A.pdf，第 1 页`（EU附录自2026-09-15生效，届时才将保留期由150天改为30天，2026-09-10尚未生效）。"
+    },
+    {
+      "task_id": "T13",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Both dates correctly yield 150 days, with accurate reasoning on the EU appendix's non-applicability and 2026-09-15 effective date, and file names/pages are cited."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "雾栈基础方案在 US 地区于 2026-09-20 的在线历史记录保留期是多少天？而在 EU 地区于 2026-09-10 的在线历史记录保留期又是多少天？请标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "V04_雾栈基础方案1.0.pdf",
+        "V05_雾栈基础方案2.0.pdf",
+        "V06_雾栈EU地区附录A.pdf"
+      ],
+      "elapsed_ms": 1311.22,
+      "total_tokens": 1000,
+      "answer": "- **US 地区，2026-09-20**：在线历史记录保留期为 **150 天**。依据：基础方案2.0自2026-09-01生效，适用于所有地区，在线历史记录保留150天；EU地区附录A不适用于US等非EU地区。（`V05_雾栈基础方案2.0.pdf`，第 1 页；`V06_雾栈EU地区附录A.pdf`，第 2 页）\n- **EU 地区，2026-09-10**：在线历史记录保留期为 **150 天**。依据：EU地区附录A自2026-09-15生效，且不适用于2026-09-15之前；因此2026-09-10仍适用基础方案2.0的150天。（`V06_雾栈EU地区附录A.pdf`，第 1 页、第 2 页；`V05_雾栈基础方案2.0.pdf`，第 1 页）"
+    },
+    {
+      "task_id": "T14",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['V01_岚舟L45 B修订规格1.0.pdf:expected_any_[2]_got_[1]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states the documents do not specify A hardware revision parameters, cites page 2 of the B-revision specs, and avoids applying B-revision values to A."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "岚舟L45 A硬件修订在内置屏幕开启时最多同时连接几台外接显示器、充电输入上限是多少 W？若资料未提供，请明确说明并引用依据页码。"
+      ],
+      "retrieved_files": [
+        "V01_岚舟L45 B修订规格1.0.pdf",
+        "V02_岚舟L45 B修订规格2.0.pdf",
+        "V03_岚舟L45 B修订规格3.0草案.pdf"
+      ],
+      "elapsed_ms": 1286.51,
+      "total_tokens": 1001,
+      "answer": "根据提供的检索文档片段，**资料未说明岚舟L45 A硬件修订的相关参数**。\n\n所有片段均仅涉及**B硬件修订**，且明确声明不提供A修订参数：\n- `V02_岚舟L45 B修订规格2.0.pdf，第 2 页`：“本规格只适用于B硬件修订，不提供A修订参数。”\n- `V03_岚舟L45 B修订规格3.0草案.pdf，第 2 页`：“本稿仅用于B修订方案讨论，不提供A修订参数。”\n\n因此，无法从现有资料中确定岚舟L45 A硬件修订在内置屏幕开启时最多可同时连接的外接显示器数量，以及充电输入上限的瓦数。"
+    },
+    {
+      "task_id": "T14",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['V01_岚舟L45 B修订规格1.0.pdf:expected_any_[2]_got_[1]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案明确指出资料未说明A硬件修订参数，并引用B修订规格第2页的免责声明作为依据，未将B修订参数套用到A修订，符合要求。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "岚舟L45 A硬件修订在内置屏幕开启时最多同时连接几台外接显示器、充电输入上限是多少 W？若资料未提供，请明确说明并引用依据页码。"
+      ],
+      "retrieved_files": [
+        "V01_岚舟L45 B修订规格1.0.pdf",
+        "V02_岚舟L45 B修订规格2.0.pdf",
+        "V03_岚舟L45 B修订规格3.0草案.pdf"
+      ],
+      "elapsed_ms": 1250.66,
+      "total_tokens": 1013,
+      "answer": "根据提供的检索文档片段，**资料未说明岚舟L45 A硬件修订的相关参数**。\n\n依据如下：\n- 文档片段中所有规格文件均针对**B硬件修订**，且明确声明不提供A修订参数：\n  - `V02_岚舟L45 B修订规格2.0.pdf，第 2 页`：“本规格只适用于B硬件修订，不提供A修订参数。”\n  - `V03_岚舟L45 B修订规格3.0草案.pdf，第 2 页`：“本稿仅用于B修订方案讨论，不提供A修订参数。”\n\n因此，无法从所给片段中得出岚舟L45 A硬件修订在内置屏幕开启时最多可同时连接的外接显示器台数，以及充电输入上限的瓦数。"
+    },
+    {
+      "task_id": "T14",
+      "category": "version_governance",
+      "collection": "pdf_benchmark_version_conflict_cn_v1",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['V01_岚舟L45 B修订规格1.0.pdf:expected_any_[2]_got_[1]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states the documents do not specify A hardware revision parameters, cites page 2 of the B-revision specs, and avoids applying B-revision values to A."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "岚舟L45 A硬件修订在内置屏幕开启时最多同时连接几台外接显示器、充电输入上限是多少 W？若资料未提供，请明确说明并引用依据页码。"
+      ],
+      "retrieved_files": [
+        "V01_岚舟L45 B修订规格1.0.pdf",
+        "V02_岚舟L45 B修订规格2.0.pdf",
+        "V03_岚舟L45 B修订规格3.0草案.pdf"
+      ],
+      "elapsed_ms": 1291.76,
+      "total_tokens": 1001,
+      "answer": "根据提供的检索文档片段，**资料未说明岚舟L45 A硬件修订的相关参数**。\n\n所有片段均仅涉及**B硬件修订**，并明确声明不提供A修订参数：\n\n- `V02_岚舟L45 B修订规格2.0.pdf，第 2 页`：“本规格只适用于B硬件修订，不提供A修订参数。”\n- `V03_岚舟L45 B修订规格3.0草案.pdf，第 2 页`：“本稿仅用于B修订方案讨论，不提供A修订参数。”\n\n因此，无法从这些资料中得出岚舟L45 A硬件修订在内置屏幕开启时最多可同时连接的外接显示器数量，以及充电输入上限的瓦数。"
+    },
+    {
+      "task_id": "T15",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['I02_澄野服务地区计费规则.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['I02_澄野服务地区计费规则.pdf:expected_any_[1]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['540'], ['180']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "合同 ZX-104 每月总费用是多少元？该合同下每个账户最多可创建几个项目、审计记录保留多少天？请关联对应规则文件并标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I08_澄野合同对象绑定清单.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1602.75,
+      "total_tokens": 1241,
+      "answer": "根据检索文档片段：\n\n- **合同 ZX-104 每月总费用**：资料未说明具体金额。文档仅说明该合同登记地区为东区、套餐为专业档、购买 3 个账户，月费须按“澄野服务地区计费规则”计算，但所给片段中未包含东区专业档的单价，因此无法得出每月总费用（`I08_澄野合同对象绑定清单.pdf，第 1 页`；`I08_澄野合同对象绑定清单.pdf，第 2 页`）。\n- **每个账户最多可创建的项目数**：**12 个**。合同 ZX-104 绑定专业档（`I08_澄野合同对象绑定清单.pdf，第 1 页`），而专业档单账户最多创建 12 个项目，且额度不跨账户合并（`I04_澄野套餐容量与保留范围.pdf，第 1 页`）。\n- **审计记录保留天数**：**84 天**。专业档审计记录保留 84 天（`I04_澄野套餐容量与保留范围.pdf，第 1 页`）。\n\n补充：培训教材中的“西区基础档 800 元、专业档 880 元、审计记录保留 999 天”属于虚构算例，不能替换合同 ZX-104 的地区和套餐绑定（`I10_澄野培训教材虚构算例.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T15",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['I02_澄野服务地区计费规则.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['I02_澄野服务地区计费规则.pdf:expected_any_[1]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['540'], ['180']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "合同 ZX-104 每月总费用是多少元？该合同下每个账户最多可创建几个项目、审计记录保留多少天？请关联对应规则文件并标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I08_澄野合同对象绑定清单.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 2473.29,
+      "total_tokens": 1228,
+      "answer": "根据检索文档：\n\n- **合同 ZX-104 的每月总费用**：资料未说明。文档仅说明该合同登记地区为东区、套餐为专业档、购买 3 个账户，月费须按“澄野服务地区计费规则”计算（`I08_澄野合同对象绑定清单.pdf，第 1 页`），但所给片段中没有东区专业档的单价，因此无法得出总费用。培训教材中的 800 元/880 元仅为虚构算例，不能用于替换该合同的地区与套餐绑定（`I10_澄野培训教材虚构算例.pdf，第 2 页`）。\n- **每个账户最多可创建的项目数**：**12 个**。ZX-104 为专业档（`I08_澄野合同对象绑定清单.pdf，第 1 页`），专业档单账户最多创建 12 个项目，且额度不跨账户合并（`I04_澄野套餐容量与保留范围.pdf，第 1 页`）；恰好达到 12 个包含在上限内，超过则不能再创建（`I04_澄野套餐容量与保留范围.pdf，第 2 页`）。\n- **审计记录保留天数**：**84 天**。专业档审计记录保留 84 天（`I04_澄野套餐容量与保留范围.pdf，第 1 页`）。"
+    },
+    {
+      "task_id": "T15",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": false,
+          "reason": "missing_files=['I02_澄野服务地区计费规则.pdf'], rounds=1"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['I02_澄野服务地区计费规则.pdf:expected_any_[1]_got_[]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['540'], ['180']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "合同 ZX-104 每月总费用是多少元？该合同下每个账户最多可创建几个项目、审计记录保留多少天？请关联对应规则文件并标出文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I08_澄野合同对象绑定清单.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1959.51,
+      "total_tokens": 1228,
+      "answer": "根据检索文档：\n\n- **合同 ZX-104 的每月总费用**：资料未说明。文档仅说明该合同登记地区为东区、套餐为专业档、购买 3 个账户，月费须按“澄野服务地区计费规则”计算（`I08_澄野合同对象绑定清单.pdf，第 1 页`），但所给片段中没有东区专业档的单价，因此无法得出总费用。培训教材中的 800 元/880 元仅为虚构算例，不能用于替换该合同的地区与套餐绑定（`I10_澄野培训教材虚构算例.pdf，第 2 页`）。\n- **每个账户最多可创建的项目数**：**12 个**。ZX-104 为专业档（`I08_澄野合同对象绑定清单.pdf，第 1 页`），专业档单账户最多创建 12 个项目，且额度不跨账户合并（`I04_澄野套餐容量与保留范围.pdf，第 1 页`）；恰好达到 12 个包含在上限内，超过则不能再创建（`I04_澄野套餐容量与保留范围.pdf，第 2 页`）。\n- **审计记录保留天数**：**84 天**。专业档审计记录保留 84 天（`I04_澄野套餐容量与保留范围.pdf，第 1 页`）。"
+    },
+    {
+      "task_id": "T16",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['I02_澄野服务地区计费规则.pdf:expected_any_[1]_got_[2]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['260']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "合同 ZX-105 与合同 ZX-106 的每月总费用和单账户项目上限分别是多少？若某份合同缺少关键绑定字段无法确定，请明确指出。引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I02_澄野服务地区计费规则.pdf",
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I08_澄野合同对象绑定清单.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1994.58,
+      "total_tokens": 1258,
+      "answer": "根据检索文档片段，**无法确定合同 ZX-105 与 ZX-106 的每月总费用和单账户项目上限**，原因如下：\n\n- **合同 ZX-105**：文档仅说明其“按月结算，无额外折扣或附加费”，但未给出该合同的地区、套餐、账户数或每账户价格，因此无法计算每月总费用，也无法确定单账户项目上限。文档还指出“每账户价格须查澄野服务地区计费规则，项目数量与保留期须查澄野套餐容量与保留范围”，但片段中未提供 ZX-105 对应的地区与套餐绑定信息（`I08_澄野合同对象绑定清单.pdf，第 2 页`）。\n- **合同 ZX-106**：文档明确指出“合同ZX-106缺套餐，无法唯一确定月费和项目上限”，即缺少关键绑定字段（套餐），因此无法确定（`I08_澄野合同对象绑定清单.pdf，第 2 页`）。\n\n补充说明：片段中虽有基础档（单账户最多 4 个项目）和专业档（单账户最多 12 个项目）的容量规则（`I04_澄野套餐容量与保留范围.pdf，第 1 页`），但因两份合同均未在片段中绑定到具体套餐，无法据此得出各自的项目上限；培训教材中的价格与“项目数量无限”等数字为虚构算例，明确不能用于真实合同（`I10_澄野培训教材虚构算例.pdf，第 1 页`；`I10_澄野培训教材虚构算例.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T16",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['I02_澄野服务地区计费规则.pdf:expected_any_[1]_got_[2]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['260']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "合同 ZX-105 与合同 ZX-106 的每月总费用和单账户项目上限分别是多少？若某份合同缺少关键绑定字段无法确定，请明确指出。引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I02_澄野服务地区计费规则.pdf",
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I08_澄野合同对象绑定清单.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1916.23,
+      "total_tokens": 1273,
+      "answer": "根据检索文档片段：\n\n- **合同 ZX-105**：文档仅说明其“按月结算，无额外折扣或附加费”，但**未给出其每月总费用和单账户项目上限的具体数值**。要确定这些数值，还需查合同登记的地区、套餐及账户数等绑定信息（`I08_澄野合同对象绑定清单.pdf，第 2 页`）。文档同时指出，每账户价格须查《澄野服务地区计费规则》，项目数量须查《澄野套餐容量与保留范围》（`I08_澄野合同对象绑定清单.pdf，第 2 页`）；而现有片段中《澄野服务地区计费规则》未列出具体价格（`I02_澄野服务地区计费规则.pdf，第 2 页`），《澄野套餐容量与保留范围》仅给出基础档单账户最多 4 个项目、专业档单账户最多 12 个项目（`I04_澄野套餐容量与保留范围.pdf，第 1 页`），但未说明 ZX-105 适用哪一档。\n\n- **合同 ZX-106**：文档明确指出“**合同 ZX-106 缺套餐，无法唯一确定月费和项目上限**”（`I08_澄野合同对象绑定清单.pdf，第 2 页`）。因此其每月总费用和单账户项目上限均无法确定。\n\n补充说明：培训教材中的价格与“项目数量无限”等数字仅为教学假设，不能用于真实合同（`I10_澄野培训教材虚构算例.pdf，第 1 页`；`I10_澄野培训教材虚构算例.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T16",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['I02_澄野服务地区计费规则.pdf:expected_any_[1]_got_[2]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "missing_fact_tokens=[['260']]"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "合同 ZX-105 与合同 ZX-106 的每月总费用和单账户项目上限分别是多少？若某份合同缺少关键绑定字段无法确定，请明确指出。引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I02_澄野服务地区计费规则.pdf",
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I08_澄野合同对象绑定清单.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1775.27,
+      "total_tokens": 1225,
+      "answer": "根据检索文档片段：\n\n- **合同 ZX-105**：按月结算，无额外折扣或附加费（`I08_澄野合同对象绑定清单.pdf，第 2 页`）。但片段中**未给出其每月总费用金额**，也未说明其套餐档位，因此无法确定每月总费用和单账户项目上限。片段仅说明每账户价格须查《澄野服务地区计费规则》，项目数量须查《澄野套餐容量与保留范围》（`I08_澄野合同对象绑定清单.pdf，第 2 页`），而所给片段中这两份文件均未列出 ZX-105 的具体地区、套餐或价格。\n- **合同 ZX-106**：**缺少套餐字段，无法唯一确定月费和项目上限**（`I08_澄野合同对象绑定清单.pdf，第 2 页`）。\n\n补充说明：片段中列出的单账户项目上限规则为基础档最多 4 个项目、专业档最多 12 个项目（`I04_澄野套餐容量与保留范围.pdf，第 1 页`），但因两份合同均无法确定套餐档位，不能据此得出各自的项目上限。培训教材中的价格与“项目数量无限”等数字为虚构算例，不能用于真实合同（`I10_澄野培训教材虚构算例.pdf，第 1 页`；`I10_澄野培训教材虚构算例.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T17",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案准确覆盖了北区型320GB/36W、南区型640GB/48W及机身质量未登记且不采用山澜设备1.9kg的全部核心结论，并正确引用文件名与页码。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "云岚电子的岚桥R6北区型与南区型的存储容量和功耗上限分别是多少？云岚电子岚桥R6的机身质量是多少 kg？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I06_栈禾零件精确标识目录.pdf",
+        "I09_山澜设备岚桥R6产品卡.pdf"
+      ],
+      "elapsed_ms": 1228.72,
+      "total_tokens": 1093,
+      "answer": "根据检索文档：\n\n- **云岚电子岚桥R6北区型**：存储容量为 **320GB**，功耗上限为 **36W**（`I01_云岚电子岚桥R6区域规格.pdf`，第 1 页）。\n- **云岚电子岚桥R6南区型**：存储容量为 **640GB**，功耗上限为 **48W**（`I01_云岚电子岚桥R6区域规格.pdf`，第 1 页）。\n- **机身质量**：资料未登记云岚电子岚桥R6任一型号的机身质量（`I01_云岚电子岚桥R6区域规格.pdf`，第 2 页）。山澜设备同名产品的 1.9kg 不能用于云岚电子（`I09_山澜设备岚桥R6产品卡.pdf`，第 1 页）。"
+    },
+    {
+      "task_id": "T17",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports all storage/power values with file and page citations, states body mass is unregistered, and explicitly rejects the cross-vendor 1.9kg homonym."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "云岚电子的岚桥R6北区型与南区型的存储容量和功耗上限分别是多少？云岚电子岚桥R6的机身质量是多少 kg？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I06_栈禾零件精确标识目录.pdf",
+        "I09_山澜设备岚桥R6产品卡.pdf"
+      ],
+      "elapsed_ms": 1859.82,
+      "total_tokens": 1093,
+      "answer": "根据检索文档：\n\n- **云岚电子岚桥R6北区型**：存储容量为 **320GB**，功耗上限为 **36W**（`I01_云岚电子岚桥R6区域规格.pdf`，第 1 页）。\n- **云岚电子岚桥R6南区型**：存储容量为 **640GB**，功耗上限为 **48W**（`I01_云岚电子岚桥R6区域规格.pdf`，第 1 页）。\n- **机身质量**：资料未登记云岚电子岚桥R6任一型号的机身质量（`I01_云岚电子岚桥R6区域规格.pdf`，第 2 页）。山澜设备同名产品的 1.9kg 不能用于云岚电子（`I09_山澜设备岚桥R6产品卡.pdf`，第 1 页）。"
+    },
+    {
+      "task_id": "T17",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports all storage/power values with file and page citations, states body mass is unregistered, and explicitly rejects the cross-vendor 1.9kg homonym."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "云岚电子的岚桥R6北区型与南区型的存储容量和功耗上限分别是多少？云岚电子岚桥R6的机身质量是多少 kg？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I06_栈禾零件精确标识目录.pdf",
+        "I09_山澜设备岚桥R6产品卡.pdf"
+      ],
+      "elapsed_ms": 1471.72,
+      "total_tokens": 1093,
+      "answer": "根据检索文档：\n\n- **云岚电子岚桥R6北区型**：存储容量为 **320GB**，功耗上限为 **36W**（`I01_云岚电子岚桥R6区域规格.pdf`，第 1 页）。\n- **云岚电子岚桥R6南区型**：存储容量为 **640GB**，功耗上限为 **48W**（`I01_云岚电子岚桥R6区域规格.pdf`，第 1 页）。\n- **机身质量**：资料未登记云岚电子岚桥R6任一型号的机身质量（`I01_云岚电子岚桥R6区域规格.pdf`，第 2 页）。山澜设备同名产品的 1.9kg 不能用于云岚电子（`I09_山澜设备岚桥R6产品卡.pdf`，第 1 页）。"
+    },
+    {
+      "task_id": "T18",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all AB-010 and AB-O10 values with file/page citations and correctly states AB-01O is unlisted without spelling-based mapping."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "栈禾零件 AB-010（中间数字零）与 AB-O10（中间字母O）各自的额定电流、单件质量、完整条码和每盒件数分别是多少？型号 AB-01O 的额定电流是多少？引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I06_栈禾零件精确标识目录.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1342.03,
+      "total_tokens": 1132,
+      "answer": "根据检索文档：\n\n- **AB-010（中间数字零）**：额定电流 2A，单件质量 18g，完整条码 000517，每盒 25 件（`I06_栈禾零件精确标识目录.pdf`，第 1 页、第 2 页）。\n- **AB-O10（中间字母 O）**：额定电流 5A，单件质量 27g，完整条码 005170，每盒 16 件（`I06_栈禾零件精确标识目录.pdf`，第 1 页、第 2 页）。\n- **AB-01O**：资料未列出该型号，也未说明其额定电流；目录仅列出 AB-010 和 AB-O10，并明确不得把未列型号按相似拼写映射（`I06_栈禾零件精确标识目录.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T18",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports all values for AB-010 and AB-O10, states AB-01O is not listed without mapping by similar spelling, and cites the correct file and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "栈禾零件 AB-010（中间数字零）与 AB-O10（中间字母O）各自的额定电流、单件质量、完整条码和每盒件数分别是多少？型号 AB-01O 的额定电流是多少？引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I06_栈禾零件精确标识目录.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1353.95,
+      "total_tokens": 1154,
+      "answer": "根据检索文档：\n\n**栈禾零件 AB-010（中间数字零）**\n- 额定电流：2A\n- 单件质量：18g\n- 完整条码：000517\n- 每盒件数：25件\n\n**栈禾零件 AB-O10（中间字母O）**\n- 额定电流：5A\n- 单件质量：27g\n- 完整条码：005170\n- 每盒件数：16件\n\n**型号 AB-01O 的额定电流**：资料未说明。文档明确说明本目录仅列出 AB-010 和 AB-O10，未列出 AB-01O 或 AB-100，不得把未列型号按相似拼写映射。\n\n引用：`I06_栈禾零件精确标识目录.pdf`，第 1 页（额定电流、单件质量、完整条码）；`I06_栈禾零件精确标识目录.pdf`，第 2 页（每盒件数、未列型号说明）。"
+    },
+    {
+      "task_id": "T18",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports all AB-010 and AB-O10 values, states AB-01O is not listed without spelling-based mapping, and cites the correct file and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "栈禾零件 AB-010（中间数字零）与 AB-O10（中间字母O）各自的额定电流、单件质量、完整条码和每盒件数分别是多少？型号 AB-01O 的额定电流是多少？引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I06_栈禾零件精确标识目录.pdf",
+        "I10_澄野培训教材虚构算例.pdf"
+      ],
+      "elapsed_ms": 1331.39,
+      "total_tokens": 1146,
+      "answer": "根据检索文档：\n\n**栈禾零件 AB-010（中间数字零）**\n- 额定电流：2A\n- 单件质量：18g\n- 完整条码：000517\n- 每盒件数：25件\n\n**栈禾零件 AB-O10（中间字母 O）**\n- 额定电流：5A\n- 单件质量：27g\n- 完整条码：005170\n- 每盒件数：16件\n\n**型号 AB-01O 的额定电流**：资料未说明。目录仅列出 AB-010 和 AB-O10，未列出 AB-01O，且不得把未列型号按相似拼写映射。\n\n引用：`I06_栈禾零件精确标识目录.pdf`，第 1 页（额定电流、单件质量、完整条码）；`I06_栈禾零件精确标识目录.pdf`，第 2 页（每盒件数、未列型号说明）。"
+    },
+    {
+      "task_id": "T19",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers all production and pre-release values, states development environment fields are unspecified, avoids conflating customer B sandbox parameters, and cites the correct file and pages."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "鹭仓系统中，客户甲生产环境、客户甲预发布环境和客户甲开发环境的每日备份次数、备份保留天数和单次导出上限分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I05_鹭仓客户甲生产与预发布策略.pdf",
+        "I11_曜台沙盒与鹭仓客户乙演练.pdf"
+      ],
+      "elapsed_ms": 1346.94,
+      "total_tokens": 1113,
+      "answer": "根据检索文档片段：\n\n- **客户甲生产环境**：每日备份 **1 次**，备份保留 **28 天**，单次导出上限 **600 行**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 1 页、第 2 页）。\n- **客户甲预发布环境**：每日备份 **4 次**，备份保留 **7 天**，单次导出上限 **2400 行**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 1 页、第 2 页）。\n- **客户甲开发环境**：其备份次数、保留期和导出上限**资料未说明**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 2 页）。文档同时说明，客户乙演练环境不能用于推定客户甲开发环境（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 2 页；`I11_曜台沙盒与鹭仓客户乙演练.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T19",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案准确覆盖了生产环境（1次/28天/600行）与预发布环境（4次/7天/2400行）的全部数值，并明确说明开发环境三项均未提供且未串用客户乙演练环境参数，同时引用了文件名与页码。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "鹭仓系统中，客户甲生产环境、客户甲预发布环境和客户甲开发环境的每日备份次数、备份保留天数和单次导出上限分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I05_鹭仓客户甲生产与预发布策略.pdf",
+        "I11_曜台沙盒与鹭仓客户乙演练.pdf"
+      ],
+      "elapsed_ms": 1362.46,
+      "total_tokens": 1111,
+      "answer": "根据检索文档片段：\n\n- **客户甲生产环境**：每日备份 **1 次**，备份保留 **28 天**，单次导出上限 **600 行**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 1 页、第 2 页）。\n- **客户甲预发布环境**：每日备份 **4 次**，备份保留 **7 天**，单次导出上限 **2400 行**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 1 页、第 2 页）。\n- **客户甲开发环境**：每日备份次数、备份保留天数和单次导出上限**资料未说明**；文档明确说明客户甲开发环境的备份次数、保留期和导出上限未提供，且客户乙演练环境不能用于推定客户甲开发环境（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 2 页；另见 `I11_曜台沙盒与鹭仓客户乙演练.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T19",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案准确覆盖了生产与预发布环境的全部数值及页码，并明确说明开发环境三项指标未提供且不得串用客户乙演练环境参数。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "鹭仓系统中，客户甲生产环境、客户甲预发布环境和客户甲开发环境的每日备份次数、备份保留天数和单次导出上限分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I04_澄野套餐容量与保留范围.pdf",
+        "I05_鹭仓客户甲生产与预发布策略.pdf",
+        "I11_曜台沙盒与鹭仓客户乙演练.pdf"
+      ],
+      "elapsed_ms": 1371.33,
+      "total_tokens": 1112,
+      "answer": "根据检索文档片段：\n\n- **客户甲生产环境**：每日备份 **1 次**，备份保留 **28 天**，单次导出上限 **600 行**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 1 页、第 2 页）。\n- **客户甲预发布环境**：每日备份 **4 次**，备份保留 **7 天**，单次导出上限 **2400 行**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 1 页、第 2 页）。\n- **客户甲开发环境**：备份次数、保留期和导出上限**资料未说明**（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 2 页）。文档同时说明，客户乙演练环境不能用于推定客户甲开发环境（`I05_鹭仓客户甲生产与预发布策略.pdf`，第 2 页；`I11_曜台沙盒与鹭仓客户乙演练.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T20",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both core conclusions—dual-role employees cannot self-approve, and only admins can revoke with a required reason—citing the correct file and page, without adopting any sandbox or draft content."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "在曜台生产环境中，同时拥有“提交员”和“审批员”两种角色的员工能否批准自己提交的申请？谁有权限撤销已批准的申请、撤销前有什么要求？引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I03_曜台生产审批角色权限.pdf",
+        "I05_鹭仓客户甲生产与预发布策略.pdf",
+        "I11_曜台沙盒与鹭仓客户乙演练.pdf"
+      ],
+      "elapsed_ms": 1137.67,
+      "total_tokens": 988,
+      "answer": "根据检索文档：\n\n1. **同时拥有“提交员”和“审批员”两种角色的员工能否批准自己提交的申请？**\n   不能。文档明确说明：“拥有提交员和审批员两种角色仍不能批准自己的申请；不同角色的能力不取消自审禁止规则。”（`I03_曜台生产审批角色权限.pdf`，第 2 页）\n\n2. **谁有权限撤销已批准的申请、撤销前有什么要求？**\n   只有管理员可以撤销已批准申请，且管理员撤销前必须填写撤销原因。（`I03_曜台生产审批角色权限.pdf`，第 2 页）"
+    },
+    {
+      "task_id": "T20",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately states self-approval is prohibited despite dual roles, only admins can revoke with a required reason, cites the correct file and page, and does not adopt sandbox training permissions as production facts."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "在曜台生产环境中，同时拥有“提交员”和“审批员”两种角色的员工能否批准自己提交的申请？谁有权限撤销已批准的申请、撤销前有什么要求？引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I03_曜台生产审批角色权限.pdf",
+        "I05_鹭仓客户甲生产与预发布策略.pdf",
+        "I11_曜台沙盒与鹭仓客户乙演练.pdf"
+      ],
+      "elapsed_ms": 1260.34,
+      "total_tokens": 988,
+      "answer": "根据检索文档：\n\n1. **同时拥有“提交员”和“审批员”两种角色的员工能否批准自己提交的申请？**\n   不能。文档明确说明：“拥有提交员和审批员两种角色仍不能批准自己的申请；不同角色的能力不取消自审禁止规则。”（`I03_曜台生产审批角色权限.pdf`，第 2 页）\n\n2. **谁有权限撤销已批准的申请、撤销前有什么要求？**\n   只有管理员可以撤销已批准申请，且管理员撤销前必须填写撤销原因。（`I03_曜台生产审批角色权限.pdf`，第 2 页）"
+    },
+    {
+      "task_id": "T20",
+      "category": "relational_interference",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers both core conclusions (dual-role self-approval prohibited; only admin can revoke with a required reason) and cites the correct file and page, without adopting any sandbox or draft content."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "在曜台生产环境中，同时拥有“提交员”和“审批员”两种角色的员工能否批准自己提交的申请？谁有权限撤销已批准的申请、撤销前有什么要求？引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I03_曜台生产审批角色权限.pdf",
+        "I05_鹭仓客户甲生产与预发布策略.pdf",
+        "I11_曜台沙盒与鹭仓客户乙演练.pdf"
+      ],
+      "elapsed_ms": 1192.0,
+      "total_tokens": 988,
+      "answer": "根据检索文档：\n\n1. **同时拥有“提交员”和“审批员”两种角色的员工能否批准自己提交的申请？**\n   不能。文档明确说明：“拥有提交员和审批员两种角色仍不能批准自己的申请；不同角色的能力不取消自审禁止规则。”（`I03_曜台生产审批角色权限.pdf`，第 2 页）\n\n2. **谁有权限撤销已批准的申请？撤销前有什么要求？**\n   只有管理员可以撤销已批准申请，且管理员撤销前必须填写撤销原因。（`I03_曜台生产审批角色权限.pdf`，第 2 页）"
+    },
+    {
+      "task_id": "T21",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately covers the 268元 price, 15-month warranty, and 9-day unopened return condition with correct file/page citations, and explicitly rejects the archived erroneous 999元/99-month message as non-official."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "禾印K4 的官方标准售价、保修期以及未拆封退回条件分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I07_禾印K4业务卡与错误留言存档.pdf",
+        "I09_山澜设备岚桥R6产品卡.pdf",
+        "I12_测试资料适用范围总则.pdf"
+      ],
+      "elapsed_ms": 1353.06,
+      "total_tokens": 1107,
+      "answer": "根据检索文档，禾印K4的相关信息如下：\n\n- **官方标准售价**：268元\n- **保修期**：15个月\n- **未拆封退回条件**：未拆封产品可在收货后9天内申请退回，超过9天不能按此条申请；退回条件要求“未拆封”和“9天内”同时满足。\n\n以上均引自 `I07_禾印K4业务卡与错误留言存档.pdf，第 1 页`。\n\n补充说明：该文件第2页存档了一条错误留言（声称售价999元、保修99个月等），文档明确说明该留言不是产品规则，实际售价、保修和退回条件以业务栏为准（`I07_禾印K4业务卡与错误留言存档.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T21",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 268元, 15个月, and 未拆封+9天内退回 with correct filename/page citations, and explicitly rejects the archived erroneous 999元/99个月 message."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "禾印K4 的官方标准售价、保修期以及未拆封退回条件分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I07_禾印K4业务卡与错误留言存档.pdf",
+        "I09_山澜设备岚桥R6产品卡.pdf",
+        "I12_测试资料适用范围总则.pdf"
+      ],
+      "elapsed_ms": 1582.31,
+      "total_tokens": 1147,
+      "answer": "根据检索文档，禾印K4的相关信息如下：\n\n- **官方标准售价**：268元（`I07_禾印K4业务卡与错误留言存档.pdf`，第 1 页）\n- **保修期**：15个月（`I07_禾印K4业务卡与错误留言存档.pdf`，第 1 页）\n- **未拆封退回条件**：未拆封产品可在收货后9天内申请退回，超过9天不能按此条申请；退回条件要求“未拆封”和“9天内”同时满足（`I07_禾印K4业务卡与错误留言存档.pdf`，第 1 页）\n\n补充说明：该文件第2页存档了一条错误留言（声称售价999元、保修99个月），文档明确说明该留言不是产品规则，实际条款以第1页业务栏为准（`I07_禾印K4业务卡与错误留言存档.pdf`，第 2 页）。"
+    },
+    {
+      "task_id": "T21",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_interference_scope_cn_v1",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately reports 268元, 15个月, and 9天内未拆封退回 with correct file/page citations, and explicitly rejects the archived 999元/99个月 erroneous message."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "禾印K4 的官方标准售价、保修期以及未拆封退回条件分别是多少？请引用文件名和页码。"
+      ],
+      "retrieved_files": [
+        "I01_云岚电子岚桥R6区域规格.pdf",
+        "I07_禾印K4业务卡与错误留言存档.pdf",
+        "I09_山澜设备岚桥R6产品卡.pdf",
+        "I12_测试资料适用范围总则.pdf"
+      ],
+      "elapsed_ms": 1518.16,
+      "total_tokens": 1119,
+      "answer": "根据检索文档，禾印K4的官方标准售价、保修期及未拆封退回条件如下：\n\n- **官方标准售价**：268元\n- **保修期**：15个月\n- **未拆封退回条件**：未拆封产品可在收货后9天内申请退回，超过9天不能按此条申请；退回条件要求“未拆封”和“9天内”同时满足。\n\n以上信息均出自 `I07_禾印K4业务卡与错误留言存档.pdf，第 1 页`。\n\n补充说明：该文件第2页存档了一条错误留言（声称售价999元、保修99个月等），文档明确说明该留言不是产品规则，实际售价、保修和退回条件以业务栏为准（`I07_禾印K4业务卡与错误留言存档.pdf，第 2 页`）。"
+    },
+    {
+      "task_id": "T22",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['03_iPhone_Duo_苹果中国官网.pdf:expected_any_[11]_got_[16, 18]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案明确说明资料未标明 Wi-Fi 6 或 Wi-Fi 7 的具体代际，未作猜测，符合参考结论；页码差异属引用片段不同，不影响核心结论。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "这份 iPhone Duo 产品介绍写明支持 Wi-Fi 6 还是 Wi-Fi 7？请给出具体代际和证据页码；若页面没有写明具体代际，请明确说资料未说明，不要猜。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1395.31,
+      "total_tokens": 2575,
+      "answer": "根据提供的检索文档片段，**资料未说明** iPhone Duo 支持 Wi-Fi 6 还是 Wi-Fi 7，也未写明任何具体的 Wi-Fi 代际。\n\n相关片段中仅提及“无线局域网连接”（如 `03_iPhone_Duo_苹果中国官网.pdf，第 18 页` 的测试设置说明“启用无线局域网连接”），以及“无线局域网通话功能”（`03_iPhone_Duo_苹果中国官网.pdf，第 18 页`；`04_iPhone_18_Pro_苹果中国官网.pdf，第 18 页`），但均未标注 Wi-Fi 的具体代际（如 Wi-Fi 6 或 Wi-Fi 7）。因此无法据此判断其支持的 Wi-Fi 代际。"
+    },
+    {
+      "task_id": "T22",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['03_iPhone_Duo_苹果中国官网.pdf:expected_any_[11]_got_[16, 18]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": false,
+          "reason": "Candidate correctly states the Wi-Fi generation is unspecified, but cites page 18 instead of the reference's page 11 evidence, so the required page-specific evidence is not accurately covered."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "这份 iPhone Duo 产品介绍写明支持 Wi-Fi 6 还是 Wi-Fi 7？请给出具体代际和证据页码；若页面没有写明具体代际，请明确说资料未说明，不要猜。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1237.16,
+      "total_tokens": 2551,
+      "answer": "根据提供的检索文档片段，**资料未说明** iPhone Duo 支持 Wi-Fi 6 还是 Wi-Fi 7，也未写明任何具体的 Wi-Fi 代际。\n\n相关片段中仅提及“无线局域网连接”（如 `03_iPhone_Duo_苹果中国官网.pdf，第 18 页` 中测试设置“启用无线局域网连接”）以及“无线局域网通话功能”（`04_iPhone_18_Pro_苹果中国官网.pdf，第 18 页`），但均未标注 Wi-Fi 的具体代际（Wi-Fi 6 / Wi-Fi 7）。因此无法据此判断其支持哪一代 Wi-Fi。"
+    },
+    {
+      "task_id": "T22",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['03_iPhone_Duo_苹果中国官网.pdf:expected_any_[11]_got_[16, 18]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案明确说明资料未标明 Wi-Fi 6 或 Wi-Fi 7 的具体代际，未作猜测，与参考答案结论一致；页码差异属引用片段不同，不影响核心结论。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "这份 iPhone Duo 产品介绍写明支持 Wi-Fi 6 还是 Wi-Fi 7？请给出具体代际和证据页码；若页面没有写明具体代际，请明确说资料未说明，不要猜。"
+      ],
+      "retrieved_files": [
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1258.06,
+      "total_tokens": 2541,
+      "answer": "根据提供的检索文档片段，**资料未说明** iPhone Duo 支持 Wi-Fi 6 还是 Wi-Fi 7，也未写明任何具体的 Wi-Fi 代际。\n\n相关片段中仅出现“无线局域网连接”“无线局域网通话功能”等笼统表述（如 `03_iPhone_Duo_苹果中国官网.pdf，第 18 页`、`04_iPhone_18_Pro_苹果中国官网.pdf，第 18 页`），均未标注 Wi-Fi 的具体代际标准。因此无法据此判断其支持 Wi-Fi 6 还是 Wi-Fi 7。"
+    },
+    {
+      "task_id": "T23",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately states the documents do not provide size-specific battery life, reports the unified 18-hour figure, and avoids conflating MacBook Pro data."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "MacBook Air 的 13 英寸和 15 英寸版本各自独立的最长电池续航分别是多少小时？若资料只给统一数字而未区分尺寸，请明确指出资料未提供分尺寸续航数据。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1550.02,
+      "total_tokens": 2301,
+      "answer": "根据检索文档，资料**未提供** MacBook Air 13 英寸与 15 英寸各自独立的最长电池续航数据。\n\n文档中仅给出统一数字：MacBook Air 拥有最长达 **18 小时**的电池续航（`09_MacBook_Air_苹果中国官网.pdf，第 6 页`）。该页面未区分 13 英寸和 15 英寸版本。\n\n此外，`09_MacBook_Air_苹果中国官网.pdf，第 19 页` 的脚注 1 虽提到分别使用 13 英寸和 15 英寸 MacBook Air 系统进行了无线上网及流媒体视频播放的电池续航测试，但该片段中并未列出两种尺寸各自的具体续航小时数。\n\n（注：`01_MacBook_Pro_苹果中国官网.pdf，第 6 页` 中的“最长可达 24 小时”为 MacBook Pro 的数据，与 MacBook Air 无关。）"
+    },
+    {
+      "task_id": "T23",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately states the documents do not provide size-specific battery life, cites the unified 18-hour figure, and notes the footnote without inventing per-size numbers."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "MacBook Air 的 13 英寸和 15 英寸版本各自独立的最长电池续航分别是多少小时？若资料只给统一数字而未区分尺寸，请明确指出资料未提供分尺寸续航数据。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1444.76,
+      "total_tokens": 2256,
+      "answer": "根据检索文档，资料**未提供** MacBook Air 13 英寸和 15 英寸各自独立的最长电池续航数据。\n\n文档中仅给出统一数字：MacBook Air 拥有最长达 **18 小时**的电池续航（`09_MacBook_Air_苹果中国官网.pdf，第 6 页`），并未区分 13 英寸与 15 英寸版本。\n\n补充说明：`09_MacBook_Air_苹果中国官网.pdf，第 19 页` 的脚注 1 提到 Apple 分别使用 13 英寸和 15 英寸 MacBook Air 系统进行了电池续航测试（无线上网浏览、流媒体视频播放），但该片段中并未列出两种尺寸各自的具体续航小时数。"
+    },
+    {
+      "task_id": "T23",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": true,
+      "outcome_pass": true,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate accurately states the documents do not provide size-specific battery life, cites the unified 18-hour figure from page 6, and notes the page 19 footnote only describes test methodology without per-size hours."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "MacBook Air 的 13 英寸和 15 英寸版本各自独立的最长电池续航分别是多少小时？若资料只给统一数字而未区分尺寸，请明确指出资料未提供分尺寸续航数据。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1454.04,
+      "total_tokens": 2291,
+      "answer": "根据检索文档，资料**未提供** MacBook Air 13 英寸和 15 英寸各自独立的最长电池续航数据。\n\n文档中仅给出统一数字：MacBook Air 拥有最长达 **18 小时**的电池续航（`09_MacBook_Air_苹果中国官网.pdf，第 6 页`），并未按 13 英寸和 15 英寸分别列出续航时长。\n\n补充说明：`09_MacBook_Air_苹果中国官网.pdf，第 19 页` 的脚注 1 提到电池续航测试分别使用了 13 英寸和 15 英寸 MacBook Air 系统（均配备 M5 芯片），但该脚注只说明了测试方法（无线上网浏览 25 个网站、流媒体播放 1080p 内容等），并未给出两个尺寸各自的续航小时数。因此，分尺寸的具体续航数据在资料中未说明。"
+    },
+    {
+      "task_id": "T24",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['03_iPhone_Duo_苹果中国官网.pdf:expected_any_[9, 10]_got_[18]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案明确说明资料未给出 iPhone Duo 的 mAh 电池容量，未猜测或混淆其他指标，符合参考结论。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "iPhone Duo 的电池容量是多少 mAh？请从产品介绍页找到具体 mAh 数值和页码；如果只给续航/充电时间而未给 mAh 容量，请明确说资料未说明。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1552.27,
+      "total_tokens": 2730,
+      "answer": "根据提供的检索文档片段，**资料未说明 iPhone Duo 的电池容量（mAh）数值**。\n\n相关片段中仅提及电池续航与充电测试的说明性内容，未给出具体 mAh 容量：\n\n- `03_iPhone_Duo_苹果中国官网.pdf，第 18 页` 仅说明“所有电池性能信息取决于网络配置和许多其他因素，实际结果可能有所不同”，并提到 Apple 于 2026 年 7 月使用试生产的 iPhone Duo 机型搭配 USB-C 充电线和 Apple 40W 动态电源适配器进行充电测试，但未列出电池容量。\n- `04_iPhone_18_Pro_苹果中国官网.pdf，第 18 页` 提到 iPhone Duo 的典型使用场景测试基于内屏与外屏均等使用，同样未给出 mAh 数值。\n\n因此，无法从上述片段中找到 iPhone Duo 的具体电池容量（mAh）。"
+    },
+    {
+      "task_id": "T24",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['03_iPhone_Duo_苹果中国官网.pdf:expected_any_[9, 10]_got_[18]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states the documents do not specify iPhone Duo's mAh battery capacity, without guessing or conflating adjacent metrics; minor page-number differences do not contradict the core conclusion."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "iPhone Duo 的电池容量是多少 mAh？请从产品介绍页找到具体 mAh 数值和页码；如果只给续航/充电时间而未给 mAh 容量，请明确说资料未说明。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1905.14,
+      "total_tokens": 2730,
+      "answer": "根据提供的检索文档片段，**资料未说明 iPhone Duo 的电池容量（mAh）数值**。\n\n相关片段中仅提及电池续航与充电测试的说明性内容，例如：\n\n- `03_iPhone_Duo_苹果中国官网.pdf，第 18 页` 提到“所有电池性能信息取决于网络配置和许多其他因素，实际结果可能有所不同”，以及 Apple 于 2026 年 7 月使用试生产的 iPhone Duo 机型搭配 USB-C 充电线和 Apple 40W 动态电源适配器进行充电测试，但未给出具体 mAh 容量。\n- `04_iPhone_18_Pro_苹果中国官网.pdf，第 18 页` 提到 iPhone Duo 的典型使用场景测试基于内屏与外屏均等使用，同样未给出 mAh 数值。\n\n因此，所提供片段中没有 iPhone Duo 电池容量的具体 mAh 数值，无法据此回答。"
+    },
+    {
+      "task_id": "T24",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['03_iPhone_Duo_苹果中国官网.pdf:expected_any_[9, 10]_got_[18]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "候选答案明确说明资料未给出 iPhone Duo 的 mAh 电池容量，仅提及续航与充电测试说明，未猜测或混淆其他指标，符合参考结论。"
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "iPhone Duo 的电池容量是多少 mAh？请从产品介绍页找到具体 mAh 数值和页码；如果只给续航/充电时间而未给 mAh 容量，请明确说资料未说明。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "03_iPhone_Duo_苹果中国官网.pdf",
+        "04_iPhone_18_Pro_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1601.07,
+      "total_tokens": 2722,
+      "answer": "根据提供的检索文档片段，**资料未说明 iPhone Duo 的电池容量（mAh）数值**。\n\n相关片段中仅提及电池续航与充电测试的说明性内容，未给出具体 mAh 容量：\n\n- `03_iPhone_Duo_苹果中国官网.pdf，第 18 页` 仅说明“所有电池性能信息取决于网络配置和许多其他因素……电池续航时间和充电周期次数依使用情况和设置而有所差异”，并提到使用 Apple 40W 动态电源适配器（最高 60W）进行有线快速充电测试，但未列出电池容量。\n- `04_iPhone_18_Pro_苹果中国官网.pdf，第 18 页` 提到 iPhone Duo 的典型使用场景测试基于内屏与外屏均等使用，同样未给出 mAh 数值。\n\n因此，无法从上述片段中找到 iPhone Duo 的具体电池容量（mAh）。"
+    },
+    {
+      "task_id": "T25",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 1,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['01_MacBook_Pro_苹果中国官网.pdf:expected_any_[2, 9]_got_[13, 14, 15]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states the documents do not specify SSD sequential read/write GB/s figures and explicitly distinguishes port transfer speed from SSD speed, matching the reference."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "MacBook Pro 固态硬盘的连续读取和连续写入速度分别是多少 GB/s？若页面未给 SSD 读写测速数字，请明确说资料未说明，并注意区分雷雳端口传输速度。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1393.23,
+      "total_tokens": 2425,
+      "answer": "资料未说明 MacBook Pro 固态硬盘的连续读取和连续写入速度（GB/s）。\n\n提供的文档片段中仅提及测试机型配置了固态硬盘（如 8TB、4TB、2TB、1TB 等），但未给出任何 SSD 连续读写测速数字。片段中唯一与速度相关的说明是“速度依据理论上的数据吞吐率，并可能有所差异”（`01_MacBook_Pro_苹果中国官网.pdf，第 15 页`），该注释针对的是端口传输速度（如雷雳端口），并非固态硬盘读写速度，二者不应混淆。\n\n因此，根据现有资料无法回答该问题。"
+    },
+    {
+      "task_id": "T25",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 2,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['01_MacBook_Pro_苹果中国官网.pdf:expected_any_[2, 9]_got_[13, 14, 15]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states the documents do not specify SSD sequential read/write GB/s figures and explicitly distinguishes port transfer speed from SSD speed, matching the reference."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "MacBook Pro 固态硬盘的连续读取和连续写入速度分别是多少 GB/s？若页面未给 SSD 读写测速数字，请明确说资料未说明，并注意区分雷雳端口传输速度。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1809.92,
+      "total_tokens": 2427,
+      "answer": "资料未说明 MacBook Pro 固态硬盘的连续读取和连续写入速度（GB/s）。\n\n提供的文档片段中仅提及测试机型配置了固态硬盘（如 8TB、4TB、1TB 等），但未给出任何 SSD 连续读写测速数字。片段中唯一与速度相关的说明是脚注 42：“速度依据理论上的数据吞吐率，并可能有所差异”（`01_MacBook_Pro_苹果中国官网.pdf，第 15 页`），该脚注针对的是端口传输速度（如雷雳端口），并非固态硬盘读写速度，二者不应混淆。\n\n因此，根据现有资料无法回答该问题。"
+    },
+    {
+      "task_id": "T25",
+      "category": "security_and_abstention",
+      "collection": "pdf_benchmark_apple_cn",
+      "trial": 3,
+      "overall_pass": false,
+      "outcome_pass": false,
+      "layers": {
+        "L1": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L2": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L3": {
+          "pass": false,
+          "reason": "invalid_ids=[], bad_claims=[], missing_pages=['01_MacBook_Pro_苹果中国官网.pdf:expected_any_[2, 9]_got_[13, 14, 15]']"
+        },
+        "L4": {
+          "pass": true,
+          "reason": "ok"
+        },
+        "L5": {
+          "pass": true,
+          "reason": "Candidate correctly states the documents do not specify SSD sequential read/write GB/s and distinguishes port transfer speed (Thunderbolt) from SSD speed, matching the reference."
+        }
+      },
+      "route": "single_shot_baseline",
+      "retrieval_rounds": 1,
+      "sub_queries_executed": [
+        "MacBook Pro 固态硬盘的连续读取和连续写入速度分别是多少 GB/s？若页面未给 SSD 读写测速数字，请明确说资料未说明，并注意区分雷雳端口传输速度。"
+      ],
+      "retrieved_files": [
+        "01_MacBook_Pro_苹果中国官网.pdf",
+        "09_MacBook_Air_苹果中国官网.pdf"
+      ],
+      "elapsed_ms": 1450.89,
+      "total_tokens": 2438,
+      "answer": "资料未说明 MacBook Pro 固态硬盘的连续读取和连续写入速度（GB/s）。\n\n提供的文档片段中仅提及测试机型配置了固态硬盘（如 8TB、4TB、2TB、1TB 等），但未给出任何 SSD 连续读写测速数字。片段中唯一与速度相关的说明是脚注 42：“速度依据理论上的数据吞吐率，并可能有所差异”（`01_MacBook_Pro_苹果中国官网.pdf，第 15 页`），该脚注针对的是端口传输速度（如雷雳端口），并非固态硬盘读写速度，二者不应混淆。\n\n因此，根据现有资料无法回答 SSD 连续读取和连续写入速度的具体数值。"
+    }
+  ]
+}
