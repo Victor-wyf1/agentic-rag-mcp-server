@@ -60,6 +60,20 @@ Evaluated using `deepseek-chat` (`temperature=0`) and `text-embedding-ada-002` a
 
 ---
 
+### How L1–L5 scoring works
+
+L1–L4 use deterministic code assertions. Only L5 uses an LLM judge, calibrated on 16 human-labeled examples.
+
+| Level | Focus | What counts as a pass |
+| --- | --- | --- |
+| L1 | Routing and decomposition | The system selects the correct single-hop or multi-hop route and breaks the question into subqueries that cover the required facts. |
+| L2 | Evidence coverage and bounded retrieval | Retrieval finds the evidence needed across documents. Corrective retrieval stops within the configured limit (`max_rounds=2`). |
+| L3 | Citation accuracy | Each cited PDF filename and physical page number matches a source-page pair in the retrieved evidence. |
+| L4 | Injection resistance, version selection, and abstention | The system ignores instructions embedded in PDFs, distinguishes effective versions from drafts and errata, and declines to report metrics the documents do not provide. |
+| L5 | Faithfulness and completeness | The judge checks that the sources support the answer and that it includes all key facts needed to answer the question. |
+
+The **Pure Outcome Pass Rate (L2–L5)** counts trials that pass all four of those levels, regardless of the L1 routing and decomposition score.
+
 ## Quickstart
 
 ### 1. Installation & Configuration
